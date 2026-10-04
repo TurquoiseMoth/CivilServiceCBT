@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Civil Service CBT Practice Test - FCSC Question Bank & Mouse Skills</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Main Application Wrapper -->
+  <div id="app-container">
+
+    <!-- Top Official Banner -->
+    <header class="official-header" role="banner">
+      <div class="header-content">
+        <div class="header-logo-group">
+          <div class="coat-of-arms-badge" aria-hidden="true">
+            <svg viewBox="0 0 48 48" class="shield-icon" fill="none" stroke="currentColor">
+              <path d="M24 4L8 10V22C8 33 15 41 24 44C33 41 40 33 40 22V10L24 4Z" fill="#2F8F83" stroke="#164E46" stroke-width="2"/>
+              <path d="M24 12V36M16 24H32" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="header-title">Federal Civil Service Commission</h1>
+            <p class="header-subtitle">Computer-Based Test (CBT) Practice & Mouse Skills Portal</p>
+          </div>
+        </div>
+
+        <div class="header-right-group">
+          <!-- Candidate Status Pill (shown if profile is completed once) -->
+          <div id="header-candidate-badge" class="header-candidate-pill" style="display: none;">
+            <div class="avatar-tiny" id="header-candidate-avatar">C</div>
+            <div class="candidate-pill-info">
+              <span class="candidate-pill-name" id="header-candidate-name">Candidate</span>
+              <button type="button" id="btn-edit-candidate" class="candidate-pill-edit" title="Click to update registration details">Edit Profile</button>
+            </div>
+          </div>
+
+          <div class="header-system-status">
+            <span class="status-indicator-dot" aria-hidden="true"></span>
+            <span class="status-text" id="header-status-text">System Ready (Offline Mode)</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Offline Security Fallback Banner (Only displayed if direct local fetch is blocked by browser file:// restrictions) -->
+    <div id="offline-load-banner" class="offline-alert-banner" style="display: none;" role="alert">
+      <div class="offline-banner-content">
+        <span class="offline-icon" aria-hidden="true">⚠️</span>
+        <div class="offline-text">
+          <strong>Direct file loading restricted by browser security policy.</strong>
+          <span>Please select <code>fcsc_quiz_modules.json</code> to load all official practice modules offline:</span>
+        </div>
+        <label class="btn btn-secondary btn-file-picker">
+          📁 Select fcsc_quiz_modules.json
+          <input type="file" id="input-quiz-json-file" accept=".json" style="display: none;">
+        </label>
+      </div>
+    </div>
+
+    <!-- SCREEN 1: WELCOME & MOUSE GUIDE -->
+    <section id="screen-welcome" class="screen-panel active" aria-labelledby="welcome-heading">
+      <div class="card welcome-card">
+        <div class="card-header text-center">
+          <span class="step-pill">Welcome Candidate</span>
+          <h2 id="welcome-heading" class="section-title">Civil Service CBT Practice Test</h2>
+          <p class="section-description">
+            This practice test will help you become comfortable using a computer mouse, 
+            selecting answers, and completing authentic civil service examinations.
+          </p>
+        </div>
+
+        <!-- Mouse Training Guide Box -->
+        <div class="mouse-guide-container">
+          <h3 class="guide-title">
+            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="6" y="3" width="12" height="18" rx="6"/>
+              <path d="M12 7V11"/>
+            </svg>
+            How to Use Your Computer Mouse
+          </h3>
+
+          <div class="guide-grid">
+            <div class="guide-step">
+              <div class="guide-number">1</div>
+              <div class="guide-body">
+                <strong>Moving the Mouse (Pointing)</strong>
+                <p>Hold the mouse gently on your desk. Slide it to move the pointer arrow on screen towards any button or text you want.</p>
+              </div>
+            </div>
+
+            <div class="guide-step">
+              <div class="guide-number">2</div>
+              <div class="guide-body">
+                <strong>Hovering (Placing the Pointer)</strong>
+                <p>When you place the pointer over buttons or options, they will change color or brighten. This tells you they are ready to click.</p>
+              </div>
+            </div>
+
+            <div class="guide-step">
+              <div class="guide-number">3</div>
+              <div class="guide-body">
+                <strong>Left-Clicking (Selecting)</strong>
+                <p>Press down quickly and gently with your index finger on the <strong>left button</strong> of the mouse once. Only one click is needed!</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Mouse Practice Box -->
+          <div class="mouse-practice-box">
+            <p class="practice-instruction">
+              <strong>Interactive Practice:</strong> Move your mouse over this button and click it to test your hand-eye coordination:
+            </p>
+            <div class="practice-action-area">
+              <button type="button" id="btn-warmup-target" class="btn btn-secondary warmup-button">
+                <span class="click-icon">👆</span> Click Me to Test Your Mouse
+              </button>
+              <div id="warmup-feedback" class="warmup-feedback-msg" aria-live="polite">
+                Mouse not clicked yet. Place your cursor over the button and click once.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Start Button -->
+        <div class="card-footer text-center">
+          <button type="button" id="btn-start-welcome" class="btn btn-primary btn-large">
+            Start Practice Test ➔
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: CANDIDATE DETAILS & REGISTRATION -->
+    <section id="screen-registration" class="screen-panel" aria-labelledby="registration-heading">
+      <div class="card registration-card">
+        <div class="card-header">
+          <div class="d-flex justify-between align-center">
+            <div>
+              <span class="step-pill">Candidate Information</span>
+              <h2 id="registration-heading" class="section-title">Candidate Details</h2>
+            </div>
+            <button type="button" id="btn-back-to-welcome" class="btn-text">
+              ← Back to Instructions
+            </button>
+          </div>
+          <p class="section-description">
+            Please enter your candidate information once. Once completed, your details will be remembered so you can practice without having to re-enter them.
+          </p>
+        </div>
+
+        <form id="candidate-form" novalidate>
+          <div class="form-grid">
+            <!-- Full Name Input -->
+            <div class="form-group">
+              <label for="input-fullname" class="form-label">
+                Full Name <span class="required-asterisk">*</span>
+                <span class="label-hint">(Click inside the box and type your name)</span>
+              </label>
+              <input 
+                type="text" 
+                id="input-fullname" 
+                name="fullname" 
+                class="form-control" 
+                placeholder="e.g. Fatima Aminu Bello" 
+                autocomplete="name"
+                required
+              >
+            </div>
+
+            <!-- Exam Number Input -->
+            <div class="form-group">
+              <label for="input-examno" class="form-label">
+                Exam Roll Number <span class="required-asterisk">*</span>
+                <span class="label-hint">(Click and type your CBT registration code)</span>
+              </label>
+              <input 
+                type="text" 
+                id="input-examno" 
+                name="examno" 
+                class="form-control" 
+                placeholder="e.g. FCSC/2026/0491" 
+                required
+              >
+            </div>
+
+            <!-- Department Dropdown Selection -->
+            <div class="form-group full-width">
+              <label for="select-department" class="form-label">
+                Department / Cadre <span class="required-asterisk">*</span>
+                <span class="label-hint">(Click the box to open choices, then click your department)</span>
+              </label>
+              <select id="select-department" name="department" class="form-control form-select" required>
+                <option value="" disabled selected>-- Click here to select your Department --</option>
+                <option value="Administration & Human Resources">Administration & Human Resource Management</option>
+                <option value="Finance & Accounts">Finance & Accounts</option>
+                <option value="Planning, Research & Statistics">Planning, Research & Statistics (PRS)</option>
+                <option value="Procurement & Stores">Public Procurement & Supply Chain</option>
+                <option value="Reform Coordination & Service Improvement">Reform Coordination & Service Improvement (SERVICOM)</option>
+                <option value="Legal & Advisory Services">Legal & Regulatory Services</option>
+              </select>
+            </div>
+
+            <!-- Gender Radio Buttons -->
+            <div class="form-group full-width">
+              <span class="form-label">
+                Gender <span class="required-asterisk">*</span>
+                <span class="label-hint">(Click the circle or the word that matches)</span>
+              </span>
+              <div class="radio-group" role="radiogroup" aria-label="Gender selection">
+                <label class="choice-bubble-card">
+                  <input type="radio" name="gender" value="Female">
+                  <span class="bubble-indicator"></span>
+                  <span class="choice-text">Female</span>
+                </label>
+
+                <label class="choice-bubble-card">
+                  <input type="radio" name="gender" value="Male">
+                  <span class="bubble-indicator"></span>
+                  <span class="choice-text">Male</span>
+                </label>
+
+                <label class="choice-bubble-card">
+                  <input type="radio" name="gender" value="Prefer Not to Say">
+                  <span class="bubble-indicator"></span>
+                  <span class="choice-text">Prefer not to say</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Agree to Instructions Checkbox -->
+            <div class="form-group full-width">
+              <label class="checkbox-card" for="checkbox-agree">
+                <input type="checkbox" id="checkbox-agree" name="agree">
+                <span class="custom-checkbox"></span>
+                <span class="checkbox-label-text">
+                  <strong>I have read and understood the exam instructions.</strong> 
+                  I confirm that I am ready to begin the Civil Service CBT practice tests.
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Live Completion Help Note -->
+          <div id="form-validation-status" class="validation-note" role="status">
+            ⚠️ Please complete all required fields above and check the agreement box to unlock the Continue button.
+          </div>
+
+          <!-- Form Actions -->
+          <div class="form-actions text-center">
+            <button type="submit" id="btn-proceed-exam" class="btn btn-primary btn-large" disabled>
+              Save & Choose Subject ➔
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: SUBJECT SELECTION -->
+    <section id="screen-subjects" class="screen-panel" aria-labelledby="subjects-heading">
+      <div class="card subjects-card">
+        <div class="card-header text-center">
+          <span class="step-pill">Step 1: Choose Subject</span>
+          <h2 id="subjects-heading" class="section-title">Select Examination Subject</h2>
+          <p class="section-description">
+            Choose any subject below to practice mouse navigation and review official FCSC question modules.
+          </p>
+        </div>
+
+        <div class="subject-grid">
+          <!-- Mathematics -->
+          <div class="subject-card" data-subject="mathematics" role="button" tabindex="0" aria-label="Select Mathematics Subject">
+            <div class="subject-card-top">
+              <div class="subject-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="subject-svg" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="4" y="2" width="16" height="20" rx="2"/>
+                  <line x1="8" y1="6" x2="16" y2="6"/>
+                  <line x1="16" y1="14" x2="16" y2="18"/>
+                  <path d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/>
+                </svg>
+              </div>
+              <span class="subject-badge" id="badge-math">4 Modules • 100 Questions</span>
+            </div>
+            <h3 class="subject-title">Mathematics</h3>
+            <p class="subject-desc">
+              Arithmetic, proportions, algebra, word problems, geometry, and quantitative reasoning.
+            </p>
+            <div class="subject-card-footer">
+              <button type="button" class="btn btn-primary btn-choose-subject">
+                Open Mathematics Modules ➔
+              </button>
+            </div>
+          </div>
+
+          <!-- English -->
+          <div class="subject-card" data-subject="english" role="button" tabindex="0" aria-label="Select English Subject">
+            <div class="subject-card-top">
+              <div class="subject-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="subject-svg" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                </svg>
+              </div>
+              <span class="subject-badge" id="badge-english">4 Modules • 100 Questions</span>
+            </div>
+            <h3 class="subject-title">English</h3>
+            <p class="subject-desc">
+              Grammatical rules, vocabulary, sentence completion, comprehension, and verbal aptitude.
+            </p>
+            <div class="subject-card-footer">
+              <button type="button" class="btn btn-primary btn-choose-subject">
+                Open English Modules ➔
+              </button>
+            </div>
+          </div>
+
+          <!-- Current Affairs -->
+          <div class="subject-card" data-subject="current_affairs" role="button" tabindex="0" aria-label="Select Current Affairs Subject">
+            <div class="subject-card-top">
+              <div class="subject-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="subject-svg" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="2" y1="12" x2="22" y2="12"/>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+              </div>
+              <span class="subject-badge" id="badge-current-affairs">4 Modules • 100 Questions</span>
+            </div>
+            <h3 class="subject-title">Current Affairs</h3>
+            <p class="subject-desc">
+              Nigerian government, federal institutions, national history, leadership, and public administration.
+            </p>
+            <div class="subject-card-footer">
+              <button type="button" class="btn btn-primary btn-choose-subject">
+                Open Current Affairs Modules ➔
+              </button>
+            </div>
+          </div>
+
+          <!-- General Knowledge -->
+          <div class="subject-card" data-subject="general_knowledge" role="button" tabindex="0" aria-label="Select General Knowledge Subject">
+            <div class="subject-card-top">
+              <div class="subject-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="subject-svg" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <span class="subject-badge" id="badge-gen-knowledge">2 Modules • 50 Questions</span>
+            </div>
+            <h3 class="subject-title">General Knowledge</h3>
+            <p class="subject-desc">
+              Public Service Rules (PSR), administrative ethics, civil service appointment, and discipline.
+            </p>
+            <div class="subject-card-footer">
+              <button type="button" class="btn btn-primary btn-choose-subject">
+                Open General Knowledge Modules ➔
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: MODULE SELECTION -->
+    <section id="screen-modules" class="screen-panel" aria-labelledby="modules-heading">
+      <div class="card modules-card">
+        <div class="card-header">
+          <div class="d-flex justify-between align-center flex-wrap gap-1">
+            <div>
+              <span class="step-pill" id="module-subject-pill">Subject Modules</span>
+              <h2 id="modules-heading" class="section-title">Select Practice Module</h2>
+            </div>
+            <button type="button" id="btn-back-to-subjects" class="btn btn-outline">
+              ← Back to Subjects
+            </button>
+          </div>
+          <p class="section-description" id="module-selection-desc">
+            Each module contains 25 questions. Click a module card below to begin your mouse training CBT session.
+          </p>
+        </div>
+
+        <!-- Dynamic Module Cards Grid (25 questions each) -->
+        <div class="module-grid" id="module-cards-container">
+          <!-- Injected via JavaScript from fcsc_quiz_modules.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 5: LIVE CBT EXAM ROOM -->
+    <section id="screen-exam" class="screen-panel" aria-labelledby="exam-heading">
+      
+      <!-- Top Exam Dashboard Bar -->
+      <div class="exam-top-bar card">
+        <div class="candidate-mini-profile">
+          <div class="avatar-circle" id="candidate-avatar">C</div>
+          <div class="candidate-meta">
+            <span class="candidate-meta-name" id="display-candidate-name">Candidate Name</span>
+            <span class="candidate-meta-sub" id="display-candidate-examno">FCSC/2026/0000</span>
+            <span class="exam-active-module-pill" id="display-exam-subject-module">Mathematics • Module 1</span>
+          </div>
+        </div>
+
+        <div class="exam-status-center">
+          <div class="question-progress-label">
+            <span id="label-question-number">Question 1 of 25</span>
+            <span class="answered-badge" id="label-answered-count">0 of 25 answered</span>
+          </div>
+          <div class="progress-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="exam-progress-fill" class="progress-bar-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <!-- Countdown Timer -->
+        <div class="exam-timer-card" id="timer-card" role="timer" aria-live="polite">
+          <span class="timer-title">Time Remaining</span>
+          <div class="timer-digits-container">
+            <svg class="timer-clock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <span id="timer-display" class="timer-digits">25:00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Question Container & Sidebar -->
+      <div class="exam-layout-grid">
+        
+        <!-- Question & Answers Card -->
+        <main class="question-main-area">
+          <div class="card question-card">
+            
+            <div class="question-header">
+              <span class="category-tag" id="question-category">Subject • Module</span>
+              <h3 id="exam-heading" class="question-title-text">
+                Loading question prompt...
+              </h3>
+            </div>
+
+            <!-- Radio Options Form (A, B, C, D) -->
+            <form id="options-form" class="options-container" role="radiogroup" aria-label="Question options">
+              <!-- Dynamically populated options A, B, C, D -->
+            </form>
+
+            <!-- Navigation Controls -->
+            <div class="question-nav-bar">
+              <div class="nav-left">
+                <button type="button" id="btn-prev-question" class="btn btn-outline" disabled>
+                  ◀ Previous
+                </button>
+                <button type="button" id="btn-clear-answer" class="btn btn-text-danger">
+                  Clear Answer
+                </button>
+              </div>
+
+              <div class="nav-right">
+                <button type="button" id="btn-next-question" class="btn btn-secondary">
+                  Next Question ▶
+                </button>
+                <button type="button" id="btn-trigger-submit" class="btn btn-primary submit-highlight-btn">
+                  Finish & Submit Exam ✔
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </main>
+
+        <!-- Question Navigation Grid (Palette) -->
+        <aside class="palette-sidebar" aria-label="Question Palette">
+          <div class="card palette-card">
+            <h4 class="palette-title">Question Palette (25)</h4>
+            <p class="palette-hint">Click any number to jump directly to that question:</p>
+
+            <div class="palette-grid" id="question-palette-grid">
+              <!-- 25 palette buttons generated dynamically -->
+            </div>
+
+            <!-- Palette Legend -->
+            <div class="palette-legend">
+              <div class="legend-item">
+                <span class="legend-box answered"></span>
+                <span>Answered</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-box current"></span>
+                <span>Current</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-box unanswered"></span>
+                <span>Not Answered</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- SCREEN 6: SUBMISSION CONFIRMATION & RESULTS SCREEN -->
+    <section id="screen-results" class="screen-panel" aria-labelledby="results-heading">
+      <div class="card results-card">
+        
+        <div class="card-header text-center">
+          <span class="step-pill score-pill">Official Result Slip</span>
+          <h2 id="results-heading" class="section-title">Civil Service CBT Examination Results</h2>
+          <p class="section-description" id="results-summary-statement">
+            You have successfully submitted your examination. Here is your detailed performance report.
+          </p>
+        </div>
+
+        <!-- Candidate Information Summary Strip -->
+        <div class="candidate-summary-strip">
+          <div class="summary-col">
+            <span class="summary-label">Candidate Name:</span>
+            <strong class="summary-value" id="result-candidate-name">-</strong>
+          </div>
+          <div class="summary-col">
+            <span class="summary-label">Exam Number:</span>
+            <strong class="summary-value" id="result-candidate-examno">-</strong>
+          </div>
+          <div class="summary-col">
+            <span class="summary-label">Subject & Module:</span>
+            <strong class="summary-value" id="result-subject-module">-</strong>
+          </div>
+          <div class="summary-col">
+            <span class="summary-label">Time Spent:</span>
+            <strong class="summary-value" id="result-time-spent">00:00</strong>
+          </div>
+        </div>
+
+        <!-- Score Breakdown Cards (/25) -->
+        <div class="score-cards-grid">
+          <div class="score-card primary-score">
+            <span class="score-card-title">Overall Score</span>
+            <div class="score-big-number" id="result-score-fraction">0 / 25</div>
+            <div class="score-percentage" id="result-score-percent">0%</div>
+          </div>
+
+          <div class="score-card correct-score">
+            <span class="score-card-title">Correct Answers</span>
+            <div class="score-big-number text-success" id="result-correct-count">0</div>
+            <span class="score-subtext">Verified right</span>
+          </div>
+
+          <div class="score-card wrong-score">
+            <span class="score-card-title">Incorrect Answers</span>
+            <div class="score-big-number text-danger" id="result-wrong-count">0</div>
+            <span class="score-subtext">Needs review</span>
+          </div>
+
+          <div class="score-card unattempted-score">
+            <span class="score-card-title">Unattempted</span>
+            <div class="score-big-number text-slate" id="result-unanswered-count">0</div>
+            <span class="score-subtext">Left blank</span>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="results-action-bar text-center">
+          <button type="button" id="btn-review-answers" class="btn btn-secondary btn-large">
+            🔍 Review Answers
+          </button>
+          <button type="button" id="btn-choose-module" class="btn btn-primary btn-large">
+            📑 Choose Another Module
+          </button>
+          <button type="button" id="btn-choose-subject" class="btn btn-outline btn-large">
+            🏛️ Select Different Subject
+          </button>
+          <button type="button" id="btn-retake-module" class="btn btn-outline btn-large">
+            🔄 Retake This Module
+          </button>
+        </div>
+
+        <!-- Detailed Question Review Section -->
+        <div class="review-section" id="review-section-target">
+          <h3 class="review-title">
+            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+              <polyline points="10 9 9 9 8 9"/>
+            </svg>
+            Detailed Answers & Explanations Review
+          </h3>
+          <p class="review-subtitle">
+            Study each question below to verify official answers, evaluate your performance, and practice careful mouse review.
+          </p>
+
+          <div id="review-questions-list" class="review-list">
+            <!-- Dynamically populated question breakdown cards -->
+          </div>
+        </div>
+
+        <!-- Bottom Actions -->
+        <div class="card-footer text-center results-bottom-actions">
+          <button type="button" id="btn-bottom-choose-module" class="btn btn-primary btn-large">
+            📑 Choose Another Module
+          </button>
+          <button type="button" id="btn-bottom-choose-subject" class="btn btn-outline btn-large">
+            🏛️ Select Different Subject
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <!-- SUBMISSION CONFIRMATION MODAL -->
+  <div id="submit-confirm-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-confirm-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-icon-badge" aria-hidden="true">❓</div>
+        <h3 id="modal-confirm-title" class="modal-title">Confirm Exam Submission</h3>
+      </div>
+      
+      <div class="modal-body">
+        <p class="modal-lead">
+          Are you sure you want to finish and submit your CBT examination now?
+        </p>
+        <div class="modal-stats-box">
+          <div class="modal-stat-line">
+            <span>Total Questions in Module:</span>
+            <strong id="modal-stat-total">25</strong>
+          </div>
+          <div class="modal-stat-line">
+            <span>Questions Answered:</span>
+            <strong id="modal-stat-answered" class="text-success">0</strong>
+          </div>
+          <div class="modal-stat-line">
+            <span>Questions Remaining:</span>
+            <strong id="modal-stat-remaining" class="text-danger">25</strong>
+          </div>
+        </div>
+        <p class="modal-warning">
+          Once submitted, your final score will be calculated and you can review all 25 questions with their official answers.
+        </p>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" id="btn-modal-cancel" class="btn btn-outline modal-btn">
+          Return to Test (Review Questions)
+        </button>
+        <button type="button" id="btn-modal-confirm" class="btn btn-primary modal-btn">
+          Yes, Submit My Exam Now ✔
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

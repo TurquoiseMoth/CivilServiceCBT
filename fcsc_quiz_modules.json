@@ -1,0 +1,4326 @@
+{
+  "sections": {
+    "general_knowledge": {
+      "total_questions": 50,
+      "module_count": 2,
+      "modules": [
+        {
+          "module": 1,
+          "question_range": "1-25",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 1,
+              "question": "What is the primary function of the Federal Civil Service Commission in Nigeria?",
+              "options": {
+                "A": "To manage military appointments",
+                "B": "To regulate university education",
+                "C": "To appoint, promote, and discipline civil servants",
+                "D": "To oversee state government operations"
+              },
+              "answer": "C",
+              "source_page": 2
+            },
+            {
+              "id": 2,
+              "question": "When was the Federal Civil Service Commission of Nigeria established?",
+              "options": {
+                "A": "1954",
+                "B": "1960",
+                "C": "1963",
+                "D": "1979"
+              },
+              "answer": "C",
+              "source_page": 2
+            },
+            {
+              "id": 3,
+              "question": "Who has the constitutional power to appoint the Chairman of the Federal Civil Service Commission?",
+              "options": {
+                "A": "The Chief Justice of Nigeria",
+                "B": "The President of the Senate",
+                "C": "The President of the Federal Republic of Nigeria",
+                "D": "The National Assembly"
+              },
+              "answer": "C",
+              "source_page": 2
+            },
+            {
+              "id": 4,
+              "question": "Which Nigerian Constitution provides for the establishment of the Federal Civil Service Commission?",
+              "options": {
+                "A": "1960 Constitution",
+                "B": "1979 Constitution",
+                "C": "1989 Constitution",
+                "D": "1999 Constitution"
+              },
+              "answer": "D",
+              "source_page": 2
+            },
+            {
+              "id": 5,
+              "question": "The Civil Service is primarily responsible for which of the following government functions?",
+              "options": {
+                "A": "Law making",
+                "B": "Policy execution",
+                "C": "Law enforcement",
+                "D": "Judicial interpretation"
+              },
+              "answer": "B",
+              "source_page": 2
+            },
+            {
+              "id": 6,
+              "question": "What is the statutory tenure of office for a Federal Civil Service Commissioner in Nigeria?",
+              "options": {
+                "A": "2 years",
+                "B": "3 years",
+                "C": "5 years",
+                "D": "10 years"
+              },
+              "answer": "C",
+              "source_page": 3
+            },
+            {
+              "id": 7,
+              "question": "Which of these is NOT a statutory function of the Federal Civil Service Commission?",
+              "options": {
+                "A": "Recruitment into the civil service",
+                "B": "Training of civil servants",
+                "C": "Promotion of civil servants",
+                "D": "Disciplinary control of civil servants"
+              },
+              "answer": "B",
+              "source_page": 3
+            },
+            {
+              "id": 8,
+              "question": "Who is the political head of a Federal Ministry in Nigeria?",
+              "options": {
+                "A": "Director-General",
+                "B": "Permanent Secretary",
+                "C": "Minister",
+                "D": "Civil Service Officer"
+              },
+              "answer": "C",
+              "source_page": 3
+            },
+            {
+              "id": 9,
+              "question": "Which of the following categories of officers is exempted from FCSC appointment procedures?",
+              "options": {
+                "A": "Clerical staff",
+                "B": "Police officers",
+                "C": "Administrative officers",
+                "D": "Executive officers"
+              },
+              "answer": "B",
+              "source_page": 3
+            },
+            {
+              "id": 10,
+              "question": "What is the official domain name extension for the Nigerian Federal Government?",
+              "options": {
+                "A": ".ng",
+                "B": ".gov.ng",
+                "C": ".fed.ng",
+                "D": ".org.ng"
+              },
+              "answer": "B",
+              "source_page": 3
+            },
+            {
+              "id": 11,
+              "question": "In which Nigerian city is the headquarters of the Federal Civil Service Commission located?",
+              "options": {
+                "A": "Lagos",
+                "B": "Kaduna",
+                "C": "Abuja",
+                "D": "Enugu"
+              },
+              "answer": "C",
+              "source_page": 3
+            },
+            {
+              "id": 12,
+              "question": "Civil servants are expected to remain non-partisan in public duties. This principle is referred to as:",
+              "options": {
+                "A": "Political apathy",
+                "B": "Political neutrality",
+                "C": "Bureaucratic independence",
+                "D": "Administrative loyalty"
+              },
+              "answer": "B",
+              "source_page": 4
+            },
+            {
+              "id": 13,
+              "question": "Which of these government bodies assists in ensuring equitable representation in the civil service structure?",
+              "options": {
+                "A": "Federal Executive Council",
+                "B": "Federal Character Commission",
+                "C": "Ministry of Finance",
+                "D": "Nigerian Bar Association"
+              },
+              "answer": "B",
+              "source_page": 4
+            },
+            {
+              "id": 14,
+              "question": "Which organ of government supervises the executive activities of the Federal Civil Service Commission?",
+              "options": {
+                "A": "The Executive",
+                "B": "The Judiciary",
+                "C": "The Legislature",
+                "D": "All of the above"
+              },
+              "answer": "A",
+              "source_page": 4
+            },
+            {
+              "id": 15,
+              "question": "Who is the administrative and accounting head of a Federal Ministry in Nigeria?",
+              "options": {
+                "A": "Commissioner",
+                "B": "Minister",
+                "C": "Director-General",
+                "D": "Permanent Secretary"
+              },
+              "answer": "D",
+              "source_page": 4
+            },
+            {
+              "id": 16,
+              "question": "The Civil Service is an administrative organ of which arm of government?",
+              "options": {
+                "A": "The Executive",
+                "B": "The Legislature",
+                "C": "The Judiciary",
+                "D": "The Electoral Commission"
+              },
+              "answer": "A",
+              "source_page": 4
+            },
+            {
+              "id": 17,
+              "question": "The mandatory retirement age for civil servants under Nigeria's Public Service Rules is:",
+              "options": {
+                "A": "60 years of age or 35 years of pensionable service",
+                "B": "65 years of age or 40 years of service",
+                "C": "55 years of age or 20 years of service",
+                "D": "70 years of age or 35 years of service"
+              },
+              "answer": "A",
+              "source_page": 4
+            },
+            {
+              "id": 18,
+              "question": "The Federal Civil Service Commission reports directly to which authority?",
+              "options": {
+                "A": "The National Assembly",
+                "B": "The Head of the Civil Service of the Federation",
+                "C": "The President of Nigeria",
+                "D": "The Office of the Auditor-General"
+              },
+              "answer": "C",
+              "source_page": 5
+            },
+            {
+              "id": 19,
+              "question": "Promotions within the Nigerian Civil Service are officially based on:",
+              "options": {
+                "A": "Tribal affiliation",
+                "B": "Religious beliefs",
+                "C": "Political loyalty",
+                "D": "Merit, seniority, and performance"
+              },
+              "answer": "D",
+              "source_page": 5
+            },
+            {
+              "id": 20,
+              "question": "Which of these documents is mandatory when applying for employment through the FCSC?",
+              "options": {
+                "A": "Bank account statement",
+                "B": "Tax clearance certificate",
+                "C": "Birth certificate or Age declaration",
+                "D": "Club recommendation letter"
+              },
+              "answer": "C",
+              "source_page": 5
+            },
+            {
+              "id": 21,
+              "question": "Which document outlines the statutory duties, conduct, and responsibilities of Nigerian civil servants?",
+              "options": {
+                "A": "Employee Handbook",
+                "B": "Public Service Rules (PSR)",
+                "C": "Trade Union Constitution",
+                "D": "Administrative Manual"
+              },
+              "answer": "B",
+              "source_page": 5
+            },
+            {
+              "id": 22,
+              "question": "At which grade level does a fresh graduate with an accredited Bachelor's degree typically start in the Nigerian Civil Service?",
+              "options": {
+                "A": "Grade Level 06",
+                "B": "Grade Level 07",
+                "C": "Grade Level 08",
+                "D": "Grade Level 09"
+              },
+              "answer": "C",
+              "source_page": 5
+            },
+            {
+              "id": 23,
+              "question": "The Federal Civil Service Commission comprises how many commissioners in total, including the Chairman?",
+              "options": {
+                "A": "7",
+                "B": "9",
+                "C": "15",
+                "D": "13"
+              },
+              "answer": "C",
+              "source_page": 5
+            },
+            {
+              "id": 24,
+              "question": "Which body administers competitive qualifying assessments for recruitment into the Federal Civil Service?",
+              "options": {
+                "A": "JAMB",
+                "B": "WAEC",
+                "C": "NECO",
+                "D": "FCSC"
+              },
+              "answer": "D",
+              "source_page": 6
+            },
+            {
+              "id": 25,
+              "question": "What is the official title of the highest-ranking career civil servant in Nigeria?",
+              "options": {
+                "A": "Chief Clerk",
+                "B": "Director-General",
+                "C": "Head of the Civil Service of the Federation",
+                "D": "Secretary-General"
+              },
+              "answer": "C",
+              "source_page": 6
+            }
+          ]
+        },
+        {
+          "module": 2,
+          "question_range": "26-50",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 26,
+              "question": "Which principle ensures that appointments in the Civil Service reflect the diverse geopolitical composition of Nigeria?",
+              "options": {
+                "A": "Equity Doctrine",
+                "B": "Federalism Rule",
+                "C": "Federal Character Principle",
+                "D": "State Inclusion Policy"
+              },
+              "answer": "C",
+              "source_page": 6
+            },
+            {
+              "id": 27,
+              "question": "Who is primarily responsible for issuing official circulars that govern the administrative conduct of civil servants?",
+              "options": {
+                "A": "Minister of Labour",
+                "B": "Head of the Civil Service of the Federation",
+                "C": "Senate Committee on Public Service",
+                "D": "Auditor-General"
+              },
+              "answer": "B",
+              "source_page": 6
+            },
+            {
+              "id": 28,
+              "question": "The Civil Service Reorganization Reform of 1988 introduced which major structural change?",
+              "options": {
+                "A": "Abolition of federal ministries",
+                "B": "Designation of Ministers as Chief Executives and accounting officers",
+                "C": "Total privatization of the civil service",
+                "D": "Decentralization of all powers to local councils"
+              },
+              "answer": "B",
+              "source_page": 6
+            },
+            {
+              "id": 29,
+              "question": "What is the primary objective of periodic civil service reforms in Nigeria?",
+              "options": {
+                "A": "To reduce workforce numbers",
+                "B": "To improve institutional efficiency and service delivery",
+                "C": "To minimize public wage bills",
+                "D": "To eliminate federal ministries"
+              },
+              "answer": "B",
+              "source_page": 7
+            },
+            {
+              "id": 30,
+              "question": "Under the Code of Conduct for Public Officers, civil servants are strictly prohibited from:",
+              "options": {
+                "A": "Voting during general elections",
+                "B": "Belonging to a religious denomination",
+                "C": "Holding partisan political office or party posts",
+                "D": "Applying for commercial loans"
+              },
+              "answer": "C",
+              "source_page": 7
+            },
+            {
+              "id": 31,
+              "question": "What is the minimum educational qualification required for appointment into junior cadres of the Federal Civil Service?",
+              "options": {
+                "A": "First School Leaving Certificate",
+                "B": "National Diploma",
+                "C": "Senior Secondary Certificate Examination (SSCE)",
+                "D": "Bachelor's Degree"
+              },
+              "answer": "C",
+              "source_page": 7
+            },
+            {
+              "id": 32,
+              "question": "The Public Service is expected to uphold which of the following core professional ethics?",
+              "options": {
+                "A": "Insubordination",
+                "B": "Corruption",
+                "C": "Impartiality and integrity",
+                "D": "Partisanship"
+              },
+              "answer": "C",
+              "source_page": 7
+            },
+            {
+              "id": 33,
+              "question": "In the Nigerian Civil Service, an officer's performance and efficiency are evaluated through:",
+              "options": {
+                "A": "Age records",
+                "B": "Ethnicity",
+                "C": "Annual Performance Evaluation Report (APER)",
+                "D": "Uniform compliance"
+              },
+              "answer": "C",
+              "source_page": 7
+            },
+            {
+              "id": 34,
+              "question": "The Federal Civil Service Commission may enforce disciplinary measures against an erring officer through:",
+              "options": {
+                "A": "Verbal warnings only",
+                "B": "Suspension, withholding of increments, demotion, or dismissal",
+                "C": "Immediate arrest without hearing",
+                "D": "Public newspaper announcement"
+              },
+              "answer": "B",
+              "source_page": 8
+            },
+            {
+              "id": 35,
+              "question": "Which category of tenure is standard for established career civil servants in Nigeria?",
+              "options": {
+                "A": "Freelance engagement",
+                "B": "Permanent and pensionable appointment",
+                "C": "Casual day labor",
+                "D": "Volunteer service"
+              },
+              "answer": "B",
+              "source_page": 8
+            },
+            {
+              "id": 36,
+              "question": "What is the Civil Service Promotion Examination specifically designed to assess?",
+              "options": {
+                "A": "Personal financial standing",
+                "B": "Loyalty to the ruling political party",
+                "C": "Professional competence, efficiency, and knowledge of service rules",
+                "D": "Community standing"
+              },
+              "answer": "C",
+              "source_page": 8
+            },
+            {
+              "id": 37,
+              "question": "Which federal ministry liaises closely with the Civil Service Commission regarding employment standards and labour relations?",
+              "options": {
+                "A": "Ministry of Justice",
+                "B": "Ministry of Finance",
+                "C": "Ministry of Labour and Employment",
+                "D": "Ministry of Foreign Affairs"
+              },
+              "answer": "C",
+              "source_page": 8
+            },
+            {
+              "id": 38,
+              "question": "What role does the Office of the Head of the Civil Service of the Federation (OHCSF) perform in recruitment?",
+              "options": {
+                "A": "Conducts local council hiring",
+                "B": "Appoints federal ministers",
+                "C": "Provides administrative policies, establishment numbers, and capacity training",
+                "D": "Issues judicial warrants"
+              },
+              "answer": "C",
+              "source_page": 8
+            },
+            {
+              "id": 39,
+              "question": "The FCSC ensures fairness and constitutional equity in federal recruitment through the application of the:",
+              "options": {
+                "A": "Political Affiliation Quota",
+                "B": "System of Nepotism",
+                "C": "Federal Character Principle",
+                "D": "Seniority Exemption Rule"
+              },
+              "answer": "C",
+              "source_page": 9
+            },
+            {
+              "id": 40,
+              "question": "When civil servants commit gross misconduct or breach established rules, they become subject to:",
+              "options": {
+                "A": "Automatic inter-state transfer",
+                "B": "Statutory disciplinary proceedings",
+                "C": "National honours awards",
+                "D": "Accelerated promotion"
+              },
+              "answer": "B",
+              "source_page": 9
+            },
+            {
+              "id": 41,
+              "question": "Which of the following is an essential ethical value promoted across the Nigerian Civil Service?",
+              "options": {
+                "A": "Partisanship",
+                "B": "Patronage",
+                "C": "Accountability and transparency",
+                "D": "Tribal allegiance"
+              },
+              "answer": "C",
+              "source_page": 9
+            },
+            {
+              "id": 42,
+              "question": "What is the primary statutory administrative rulebook guiding civil service operations and conduct in Nigeria?",
+              "options": {
+                "A": "The Federal Gazette",
+                "B": "The Public Service Rules (PSR)",
+                "C": "The Annual Budget Act",
+                "D": "The Trade Union Handbook"
+              },
+              "answer": "B",
+              "source_page": 9
+            },
+            {
+              "id": 43,
+              "question": "The standard appraisal document used to assess civil servants annually in Nigeria is abbreviated as:",
+              "options": {
+                "A": "PER",
+                "B": "APER (Annual Performance Evaluation Report)",
+                "C": "FCSC Memo",
+                "D": "CPS"
+              },
+              "answer": "B",
+              "source_page": 9
+            },
+            {
+              "id": 44,
+              "question": "One of the foundational constitutional objectives of the Federal Civil Service Commission is to:",
+              "options": {
+                "A": "Collect customs duties",
+                "B": "Construct interstate highways",
+                "C": "Ensure a merit-driven, disciplined, and efficient civil service",
+                "D": "Organize party campaigns"
+              },
+              "answer": "C",
+              "source_page": 10
+            },
+            {
+              "id": 45,
+              "question": "The Nigerian Civil Service is structured to function under which administrative framework?",
+              "options": {
+                "A": "Military decree",
+                "B": "Democratic governance and rule of law",
+                "C": "Autocratic executive orders",
+                "D": "Totalitarian regime"
+              },
+              "answer": "B",
+              "source_page": 10
+            },
+            {
+              "id": 46,
+              "question": "In which year did the Federal Military Government implement the landmark Udoji Civil Service Review Commission recommendations?",
+              "options": {
+                "A": "1963",
+                "B": "1974",
+                "C": "1988",
+                "D": "1999"
+              },
+              "answer": "B",
+              "source_page": 10
+            },
+            {
+              "id": 47,
+              "question": "A primary challenge addressed during civil service modernization in Nigeria is:",
+              "options": {
+                "A": "Overstaffing, redundancy, and bureaucratic delay",
+                "B": "Lack of private sector investors",
+                "C": "Building residential estates",
+                "D": "International exchange rate fluctuations"
+              },
+              "answer": "A",
+              "source_page": 10
+            },
+            {
+              "id": 48,
+              "question": "Which of the following remains a significant administrative impediment in the Civil Service?",
+              "options": {
+                "A": "Excessive private sector involvement",
+                "B": "High level of automated office operations",
+                "C": "Bureaucratic bottlenecks and red tape",
+                "D": "Frequent municipal amalgamations"
+              },
+              "answer": "C",
+              "source_page": 10
+            },
+            {
+              "id": 49,
+              "question": "A career officer appointed by the Federal Civil Service Commission is assigned to work in:",
+              "options": {
+                "A": "Private commercial conglomerates",
+                "B": "A foreign multinational company",
+                "C": "A federal Ministry, Department, or Agency (MDA)",
+                "D": "A local government ward exclusively"
+              },
+              "answer": "C",
+              "source_page": 11
+            },
+            {
+              "id": 50,
+              "question": "The Federal Civil Service Commission operates under which sector of the national economy?",
+              "options": {
+                "A": "The Informal Sector",
+                "B": "The Private Commercial Sector",
+                "C": "The Public / Government Sector",
+                "D": "The Extractive Industrial Sector"
+              },
+              "answer": "C",
+              "source_page": 11
+            }
+          ]
+        }
+      ]
+    },
+    "current_affairs": {
+      "total_questions": 100,
+      "module_count": 4,
+      "modules": [
+        {
+          "module": 1,
+          "question_range": "1-25",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 1,
+              "question": "Who is the Senate President of Nigeria as of 2025?",
+              "options": {
+                "A": "Godswill Akpabio",
+                "B": "Ahmed Lawan",
+                "C": "Femi Gbajabiamila",
+                "D": "Orji Uzor Kalu"
+              },
+              "answer": "A",
+              "source_page": 12
+            },
+            {
+              "id": 2,
+              "question": "Which state is currently the highest producer of crude oil in Nigeria?",
+              "options": {
+                "A": "Rivers",
+                "B": "Bayelsa",
+                "C": "Delta",
+                "D": "Akwa Ibom"
+              },
+              "answer": "D",
+              "source_page": 12
+            },
+            {
+              "id": 3,
+              "question": "What is the capital city of Ekiti State?",
+              "options": {
+                "A": "Ado-Ekiti",
+                "B": "Ikere-Ekiti",
+                "C": "Iyin-Ekiti",
+                "D": "Aramoko-Ekiti"
+              },
+              "answer": "A",
+              "source_page": 12
+            },
+            {
+              "id": 4,
+              "question": "Who was appointed Inspector-General of Police (IGP) in Nigeria in 2023?",
+              "options": {
+                "A": "Usman Alkali Baba",
+                "B": "Kayode Egbetokun",
+                "C": "Ibrahim Idris",
+                "D": "Solomon Arase"
+              },
+              "answer": "B",
+              "source_page": 12
+            },
+            {
+              "id": 5,
+              "question": "On which date was Nigeria's current democratic administration inaugurated into office?",
+              "options": {
+                "A": "May 29, 2023",
+                "B": "June 12, 2023",
+                "C": "May 29, 2024",
+                "D": "October 1, 2023"
+              },
+              "answer": "A",
+              "source_page": 12
+            },
+            {
+              "id": 6,
+              "question": "What is the national minimum wage enacted under Nigeria's National Minimum Wage Act of 2024?",
+              "options": {
+                "A": "₦18,000",
+                "B": "₦30,000",
+                "C": "₦70,000",
+                "D": "₦50,000"
+              },
+              "answer": "C",
+              "source_page": 13
+            },
+            {
+              "id": 7,
+              "question": "Who was appointed Governor of the Central Bank of Nigeria (CBN) in 2023?",
+              "options": {
+                "A": "Olayemi Cardoso",
+                "B": "Godwin Emefiele",
+                "C": "Aisha Ahmad",
+                "D": "Sanusi Lamido Sanusi"
+              },
+              "answer": "A",
+              "source_page": 13
+            },
+            {
+              "id": 8,
+              "question": "Which Nigerian metropolis recently inaugurated the Blue Line and Red Line metro rail transit systems?",
+              "options": {
+                "A": "Abuja",
+                "B": "Lagos",
+                "C": "Port Harcourt",
+                "D": "Kano"
+              },
+              "answer": "B",
+              "source_page": 13
+            },
+            {
+              "id": 9,
+              "question": "Who was appointed Chief of Army Staff in Nigeria in 2024?",
+              "options": {
+                "A": "Faruk Yahaya",
+                "B": "Taoreed Lagbaja",
+                "C": "Olufemi Oluyede",
+                "D": "Tukur Buratai"
+              },
+              "answer": "C",
+              "source_page": 13
+            },
+            {
+              "id": 10,
+              "question": "In what year did Nigeria celebrate the centenary (100 years) of its national amalgamation?",
+              "options": {
+                "A": "2010",
+                "B": "2014",
+                "C": "2016",
+                "D": "2020"
+              },
+              "answer": "B",
+              "source_page": 13
+            },
+            {
+              "id": 11,
+              "question": "What is the primary statutory function of the National Orientation Agency (NOA)?",
+              "options": {
+                "A": "To promote commercial tourism",
+                "B": "To regulate higher education standards",
+                "C": "To communicate government policies and cultivate civic values among citizens",
+                "D": "To conduct federal general elections"
+              },
+              "answer": "C",
+              "source_page": 14
+            },
+            {
+              "id": 12,
+              "question": "Who was appointed Minister of Education in Nigeria in 2023?",
+              "options": {
+                "A": "Prof. Tahir Mamman",
+                "B": "Adamu Adamu",
+                "C": "Isa Pantami",
+                "D": "Nyesom Wike"
+              },
+              "answer": "A",
+              "source_page": 14
+            },
+            {
+              "id": 13,
+              "question": "Which political party formed the Federal Government following the 2023 general elections?",
+              "options": {
+                "A": "Peoples Democratic Party (PDP)",
+                "B": "All Progressives Congress (APC)",
+                "C": "Labour Party (LP)",
+                "D": "All Progressives Grand Alliance (APGA)"
+              },
+              "answer": "B",
+              "source_page": 14
+            },
+            {
+              "id": 14,
+              "question": "Which Nigerian state is officially nicknamed the 'Centre of Excellence'?",
+              "options": {
+                "A": "Abuja (FCT)",
+                "B": "Rivers",
+                "C": "Lagos",
+                "D": "Ogun"
+              },
+              "answer": "C",
+              "source_page": 14
+            },
+            {
+              "id": 15,
+              "question": "Official Nigerian bank notes and coins are produced by which corporation?",
+              "options": {
+                "A": "Central Bank of Nigeria Headquarters",
+                "B": "Nigerian Security Printing and Minting Plc",
+                "C": "Federal Reserve Corporation",
+                "D": "Ministry of Budget and Economic Planning"
+              },
+              "answer": "B",
+              "source_page": 14
+            },
+            {
+              "id": 16,
+              "question": "Who was appointed Secretary to the Government of the Federation (SGF) in 2023?",
+              "options": {
+                "A": "Boss Mustapha",
+                "B": "George Akume",
+                "C": "Babagana Monguno",
+                "D": "Ibrahim Gambari"
+              },
+              "answer": "B",
+              "source_page": 15
+            },
+            {
+              "id": 17,
+              "question": "Which nation in the Middle East reached an agreement to restore visa issuance for Nigerian passport holders?",
+              "options": {
+                "A": "United States",
+                "B": "United Kingdom",
+                "C": "United Arab Emirates",
+                "D": "Canada"
+              },
+              "answer": "C",
+              "source_page": 15
+            },
+            {
+              "id": 18,
+              "question": "Who was appointed Coordinating Minister of Health and Social Welfare in 2023?",
+              "options": {
+                "A": "Osagie Ehanire",
+                "B": "Muhammad Ali Pate",
+                "C": "Chris Ngige",
+                "D": "Festus Keyamo"
+              },
+              "answer": "B",
+              "source_page": 15
+            },
+            {
+              "id": 19,
+              "question": "What was the proposed commercial title for Nigeria's projected national carrier?",
+              "options": {
+                "A": "Nigeria Jet",
+                "B": "Air Naija",
+                "C": "Nigeria Air",
+                "D": "Naija Airways"
+              },
+              "answer": "C",
+              "source_page": 15
+            },
+            {
+              "id": 20,
+              "question": "Which Nigerian state occupies the largest land area?",
+              "options": {
+                "A": "Borno",
+                "B": "Niger",
+                "C": "Kaduna",
+                "D": "Taraba"
+              },
+              "answer": "B",
+              "source_page": 15
+            },
+            {
+              "id": 21,
+              "question": "Who serves as the Chairman of the Independent National Electoral Commission (INEC)?",
+              "options": {
+                "A": "Prof. Mahmood Yakubu",
+                "B": "Prof. Attahiru Jega",
+                "C": "Festus Okoye",
+                "D": "Mike Igini"
+              },
+              "answer": "A",
+              "source_page": 16
+            },
+            {
+              "id": 22,
+              "question": "Which south-western state in Nigeria is historically known as the 'Gateway State'?",
+              "options": {
+                "A": "Ogun",
+                "B": "Ondo",
+                "C": "Edo",
+                "D": "Kwara"
+              },
+              "answer": "A",
+              "source_page": 16
+            },
+            {
+              "id": 23,
+              "question": "What is the official title of the legislative arm of the Nigerian Federal Government?",
+              "options": {
+                "A": "House of Chiefs",
+                "B": "Federal Parliament",
+                "C": "National Assembly",
+                "D": "Central Council"
+              },
+              "answer": "C",
+              "source_page": 16
+            },
+            {
+              "id": 24,
+              "question": "Who was appointed Minister of Works in Nigeria in 2023?",
+              "options": {
+                "A": "Babatunde Fashola",
+                "B": "David Umahi",
+                "C": "Hadi Sirika",
+                "D": "Simon Lalong"
+              },
+              "answer": "B",
+              "source_page": 16
+            },
+            {
+              "id": 25,
+              "question": "Which distinguished Nigerian economist was appointed Director-General of the World Trade Organization (WTO)?",
+              "options": {
+                "A": "Dr. Ngozi Okonjo-Iweala",
+                "B": "Amina J. Mohammed",
+                "C": "Dr. Oby Ezekwesili",
+                "D": "Prof. Dora Akunyili"
+              },
+              "answer": "A",
+              "source_page": 16
+            }
+          ]
+        },
+        {
+          "module": 2,
+          "question_range": "26-50",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 26,
+              "question": "What does the abbreviation NAFDAC stand for?",
+              "options": {
+                "A": "National Agency for Drugs and Food Control",
+                "B": "National Agency for Food and Drug Administration and Control",
+                "C": "Nigerian Agency for Federal Drug Administration Commission",
+                "D": "National Authority for Food and Drug Compliance"
+              },
+              "answer": "B",
+              "source_page": 17
+            },
+            {
+              "id": 27,
+              "question": "In which year did Nigeria adopt its current Fourth Republic Constitution?",
+              "options": {
+                "A": "1993",
+                "B": "1999",
+                "C": "2001",
+                "D": "1995"
+              },
+              "answer": "B",
+              "source_page": 17
+            },
+            {
+              "id": 28,
+              "question": "Who was appointed National Security Adviser (NSA) of Nigeria in 2023?",
+              "options": {
+                "A": "Nuhu Ribadu",
+                "B": "Babagana Monguno",
+                "C": "Lucky Irabor",
+                "D": "Tukur Buratai"
+              },
+              "answer": "A",
+              "source_page": 17
+            },
+            {
+              "id": 29,
+              "question": "Which Nigerian state is widely referred to as the 'Coal City State'?",
+              "options": {
+                "A": "Enugu",
+                "B": "Ebonyi",
+                "C": "Anambra",
+                "D": "Abia"
+              },
+              "answer": "A",
+              "source_page": 17
+            },
+            {
+              "id": 30,
+              "question": "What major economic policy decision was announced on May 29, 2023 during the presidential inauguration?",
+              "options": {
+                "A": "Introduction of higher denomination banknotes",
+                "B": "Immediate ending of petrol subsidy payments",
+                "C": "Sale of public telecommunication companies",
+                "D": "Suspension of all import tariffs"
+              },
+              "answer": "B",
+              "source_page": 17
+            },
+            {
+              "id": 31,
+              "question": "Nigeria is officially organized into how many geopolitical zones?",
+              "options": {
+                "A": "4",
+                "B": "5",
+                "C": "6",
+                "D": "8"
+              },
+              "answer": "C",
+              "source_page": 18
+            },
+            {
+              "id": 32,
+              "question": "Which of the following states is situated within the oil-producing Niger Delta region?",
+              "options": {
+                "A": "Kano",
+                "B": "Sokoto",
+                "C": "Delta",
+                "D": "Plateau"
+              },
+              "answer": "C",
+              "source_page": 18
+            },
+            {
+              "id": 33,
+              "question": "Who designed the national flag of Nigeria in 1959?",
+              "options": {
+                "A": "Michael Taiwo Akinkunmi",
+                "B": "Ben Enwonwu",
+                "C": "Wole Soyinka",
+                "D": "Herbert Macaulay"
+              },
+              "answer": "A",
+              "source_page": 18
+            },
+            {
+              "id": 34,
+              "question": "What is the primary constitutional responsibility of the Armed Forces of Nigeria?",
+              "options": {
+                "A": "Enforcing civil road traffic rules",
+                "B": "Defending Nigeria from external aggression and preserving its territorial boundaries",
+                "C": "Supervising tax assessments",
+                "D": "Auditing government accounts"
+              },
+              "answer": "B",
+              "source_page": 18
+            },
+            {
+              "id": 35,
+              "question": "Which federal agency is charged with assessing and collecting federal government tax revenues?",
+              "options": {
+                "A": "Federal Inland Revenue Service (FIRS)",
+                "B": "Customs Service Bureau",
+                "C": "Nigerian Ports Authority",
+                "D": "Fiscal Commission"
+              },
+              "answer": "A",
+              "source_page": 18
+            },
+            {
+              "id": 36,
+              "question": "What is the capital city of Delta State?",
+              "options": {
+                "A": "Warri",
+                "B": "Asaba",
+                "C": "Sapele",
+                "D": "Ughelli"
+              },
+              "answer": "B",
+              "source_page": 19
+            },
+            {
+              "id": 37,
+              "question": "Which regional organization was established in Lagos on May 28, 1975 to foster economic integration in West Africa?",
+              "options": {
+                "A": "African Union (AU)",
+                "B": "Economic Community of West African States (ECOWAS)",
+                "C": "Commonwealth of Nations",
+                "D": "OPEC"
+              },
+              "answer": "B",
+              "source_page": 19
+            },
+            {
+              "id": 38,
+              "question": "Who was the first democratically elected Executive President of Nigeria's Fourth Republic?",
+              "options": {
+                "A": "Alhaji Shehu Shagari",
+                "B": "Chief Olusegun Obasanjo",
+                "C": "Dr. Goodluck Jonathan",
+                "D": "Alhaji Umaru Musa Yar'Adua"
+              },
+              "answer": "B",
+              "source_page": 19
+            },
+            {
+              "id": 39,
+              "question": "Which geopolitical region of Nigeria is traditionally most recognized for commercial cocoa cultivation?",
+              "options": {
+                "A": "North-West",
+                "B": "South-East",
+                "C": "South-West",
+                "D": "North-East"
+              },
+              "answer": "C",
+              "source_page": 19
+            },
+            {
+              "id": 40,
+              "question": "Who was appointed Minister of the Federal Capital Territory (FCT) in 2023?",
+              "options": {
+                "A": "Mohammed Bello",
+                "B": "Nyesom Wike",
+                "C": "Nasir El-Rufai",
+                "D": "Babatunde Fashola"
+              },
+              "answer": "B",
+              "source_page": 19
+            },
+            {
+              "id": 41,
+              "question": "What is the national currency unit of Nigeria?",
+              "options": {
+                "A": "Shilling",
+                "B": "Dollar",
+                "C": "Franc",
+                "D": "Naira"
+              },
+              "answer": "D",
+              "source_page": 20
+            },
+            {
+              "id": 42,
+              "question": "Who was elected and sworn in as the President of Nigeria on May 29, 2023?",
+              "options": {
+                "A": "Bola Ahmed Tinubu",
+                "B": "Muhammadu Buhari",
+                "C": "Goodluck Jonathan",
+                "D": "Atiku Abubakar"
+              },
+              "answer": "A",
+              "source_page": 20
+            },
+            {
+              "id": 43,
+              "question": "Which agency regulates and sets academic benchmarks for all universities in Nigeria?",
+              "options": {
+                "A": "NABTEB",
+                "B": "JAMB",
+                "C": "National Universities Commission (NUC)",
+                "D": "WAEC"
+              },
+              "answer": "C",
+              "source_page": 20
+            },
+            {
+              "id": 44,
+              "question": "What term describes a parliament comprising two separate legislative chambers?",
+              "options": {
+                "A": "Unicameral",
+                "B": "Bi-Assembly",
+                "C": "Bicameral",
+                "D": "Tripartite"
+              },
+              "answer": "C",
+              "source_page": 20
+            },
+            {
+              "id": 45,
+              "question": "Which Nigerian city hosts the nation's busiest international air transport hub, Murtala Muhammed International Airport?",
+              "options": {
+                "A": "Abuja",
+                "B": "Port Harcourt",
+                "C": "Kano",
+                "D": "Lagos"
+              },
+              "answer": "D",
+              "source_page": 20
+            },
+            {
+              "id": 46,
+              "question": "Who is the current Vice President of Nigeria?",
+              "options": {
+                "A": "Prof. Yemi Osinbajo",
+                "B": "Senator Kashim Shettima",
+                "C": "Peter Obi",
+                "D": "Rabiu Kwankwaso"
+              },
+              "answer": "B",
+              "source_page": 21
+            },
+            {
+              "id": 47,
+              "question": "Under the Petroleum Industry Act (PIA) of 2021, the national oil corporation was reorganized into:",
+              "options": {
+                "A": "Nigerian Ports Authority",
+                "B": "Petroleum Pricing Regulatory Agency",
+                "C": "NNPC Limited",
+                "D": "Department of Petroleum Resources"
+              },
+              "answer": "C",
+              "source_page": 21
+            },
+            {
+              "id": 48,
+              "question": "Which Nigerian state is popularly known as the 'Heartbeat of the Nation'?",
+              "options": {
+                "A": "Edo",
+                "B": "Delta",
+                "C": "Lagos",
+                "D": "Anambra"
+              },
+              "answer": "A",
+              "source_page": 21
+            },
+            {
+              "id": 49,
+              "question": "What is the official language of official correspondence and national governance in Nigeria?",
+              "options": {
+                "A": "French",
+                "B": "Hausa",
+                "C": "English",
+                "D": "Pidgin"
+              },
+              "answer": "C",
+              "source_page": 21
+            },
+            {
+              "id": 50,
+              "question": "Under the Nigerian Constitution, what is the maximum duration of a single term for an elected President?",
+              "options": {
+                "A": "3 years",
+                "B": "4 years",
+                "C": "8 years",
+                "D": "6 years"
+              },
+              "answer": "B",
+              "source_page": 21
+            }
+          ]
+        },
+        {
+          "module": 3,
+          "question_range": "51-75",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 51,
+              "question": "Which examination body in Nigeria conducts the Unified Tertiary Matriculation Examination (UTME)?",
+              "options": {
+                "A": "WAEC",
+                "B": "JAMB",
+                "C": "NECO",
+                "D": "NABTEB"
+              },
+              "answer": "B",
+              "source_page": 22
+            },
+            {
+              "id": 52,
+              "question": "What does the abbreviation EFCC stand for?",
+              "options": {
+                "A": "Economic and Financial Crimes Commission",
+                "B": "Electoral Finance and Corruption Commission",
+                "C": "Economic Fund Control Committee",
+                "D": "Equity and Fraud Control Commission"
+              },
+              "answer": "A",
+              "source_page": 22
+            },
+            {
+              "id": 53,
+              "question": "Who was sworn in as Chief Justice of Nigeria (CJN) in August 2024?",
+              "options": {
+                "A": "Ibrahim Tanko Muhammad",
+                "B": "Olukayode Ariwoola",
+                "C": "Mary Peter-Odili",
+                "D": "Kudirat Kekere-Ekun"
+              },
+              "answer": "D",
+              "source_page": 22
+            },
+            {
+              "id": 54,
+              "question": "In what year was the National Youth Service Corps (NYSC) established?",
+              "options": {
+                "A": "1963",
+                "B": "1973",
+                "C": "1983",
+                "D": "1993"
+              },
+              "answer": "B",
+              "source_page": 22
+            },
+            {
+              "id": 55,
+              "question": "What is the official title of the upper legislative house of the National Assembly of Nigeria?",
+              "options": {
+                "A": "The Senate",
+                "B": "House of Representatives",
+                "C": "Council of Chiefs",
+                "D": "Federal Legislative Council"
+              },
+              "answer": "A",
+              "source_page": 22
+            },
+            {
+              "id": 56,
+              "question": "Into how many geopolitical zones is Nigeria structured for regional administration?",
+              "options": {
+                "A": "4",
+                "B": "5",
+                "C": "6",
+                "D": "7"
+              },
+              "answer": "C",
+              "source_page": 23
+            },
+            {
+              "id": 57,
+              "question": "What is the full official name of Nigeria?",
+              "options": {
+                "A": "Federal Republic of Nigeria",
+                "B": "United Republic of Nigeria",
+                "C": "Republic of Nigeria",
+                "D": "Nigerian Federation"
+              },
+              "answer": "A",
+              "source_page": 23
+            },
+            {
+              "id": 58,
+              "question": "Who became Nigeria's first military Head of State in January 1966?",
+              "options": {
+                "A": "General Yakubu Gowon",
+                "B": "Major-General Johnson Aguiyi-Ironsi",
+                "C": "General Olusegun Obasanjo",
+                "D": "General Murtala Mohammed"
+              },
+              "answer": "B",
+              "source_page": 23
+            },
+            {
+              "id": 59,
+              "question": "What are the official colors of the national flag of Nigeria?",
+              "options": {
+                "A": "Green, white, green",
+                "B": "Blue and white",
+                "C": "Green and white",
+                "D": "White, green, white"
+              },
+              "answer": "C",
+              "source_page": 23
+            },
+            {
+              "id": 60,
+              "question": "What does the abbreviation FRSC stand for in Nigeria?",
+              "options": {
+                "A": "Federal Road Safety Corps",
+                "B": "Federal Rail System Council",
+                "C": "Federal Rescue Services Commission",
+                "D": "Federation of Road Security Council"
+              },
+              "answer": "A",
+              "source_page": 23
+            },
+            {
+              "id": 61,
+              "question": "Which paramilitary agency oversees passport issuance, entry visas, and border enforcement in Nigeria?",
+              "options": {
+                "A": "Nigeria Immigration Service (NIS)",
+                "B": "Nigeria Police Force (NPF)",
+                "C": "National Drug Law Enforcement Agency (NDLEA)",
+                "D": "Department of State Services (DSS)"
+              },
+              "answer": "A",
+              "source_page": 24
+            },
+            {
+              "id": 62,
+              "question": "Who was elected Speaker of the 10th House of Representatives of Nigeria in 2023?",
+              "options": {
+                "A": "Femi Gbajabiamila",
+                "B": "Tajudeen Abbas",
+                "C": "Ahmed Idris Wase",
+                "D": "Benjamin Kalu"
+              },
+              "answer": "B",
+              "source_page": 24
+            },
+            {
+              "id": 63,
+              "question": "What product represents Nigeria's largest source of export earnings?",
+              "options": {
+                "A": "Cocoa",
+                "B": "Coal",
+                "C": "Crude Petroleum",
+                "D": "Natural Rubber"
+              },
+              "answer": "C",
+              "source_page": 24
+            },
+            {
+              "id": 64,
+              "question": "Which Nigerian state was historically renowned for massive commercial groundnut pyramids?",
+              "options": {
+                "A": "Kano",
+                "B": "Katsina",
+                "C": "Sokoto",
+                "D": "Bauchi"
+              },
+              "answer": "A",
+              "source_page": 24
+            },
+            {
+              "id": 65,
+              "question": "Who was elected as Nigeria's first Executive President under the Second Republic (1979)?",
+              "options": {
+                "A": "Dr. Nnamdi Azikiwe",
+                "B": "General Olusegun Obasanjo",
+                "C": "Alhaji Shehu Shagari",
+                "D": "General Yakubu Gowon"
+              },
+              "answer": "C",
+              "source_page": 24
+            },
+            {
+              "id": 66,
+              "question": "What does the abbreviation NDLEA represent?",
+              "options": {
+                "A": "National Drug Law Enforcement Agency",
+                "B": "Nigerian Department for Law and Emergency Affairs",
+                "C": "National Directorate for Legal and Economic Affairs",
+                "D": "Nigerian Drug Law Enforcement Authority"
+              },
+              "answer": "A",
+              "source_page": 25
+            },
+            {
+              "id": 67,
+              "question": "Which Nigerian state is recognized as the 'Power State' because of major hydroelectric power stations?",
+              "options": {
+                "A": "Kogi",
+                "B": "Niger",
+                "C": "Kaduna",
+                "D": "Kebbi"
+              },
+              "answer": "B",
+              "source_page": 25
+            },
+            {
+              "id": 68,
+              "question": "What is the official acronym of Nigeria's national electoral commission?",
+              "options": {
+                "A": "EFCC",
+                "B": "NASS",
+                "C": "INEC",
+                "D": "FRSC"
+              },
+              "answer": "C",
+              "source_page": 25
+            },
+            {
+              "id": 69,
+              "question": "What is Nigeria's international telephone country dialing code?",
+              "options": {
+                "A": "+244",
+                "B": "+234",
+                "C": "+233",
+                "D": "+250"
+              },
+              "answer": "B",
+              "source_page": 25
+            },
+            {
+              "id": 70,
+              "question": "Which British colonial governor amalgamated the Northern and Southern Protectorates of Nigeria in 1914?",
+              "options": {
+                "A": "Lord Macaulay",
+                "B": "Lord Frederick Lugard",
+                "C": "Sir Hugh Clifford",
+                "D": "Lord Milner"
+              },
+              "answer": "B",
+              "source_page": 25
+            },
+            {
+              "id": 71,
+              "question": "Who served as the first indigenous Governor-General of Nigeria upon national independence?",
+              "options": {
+                "A": "Sir Abubakar Tafawa Balewa",
+                "B": "Dr. Nnamdi Azikiwe",
+                "C": "Chief Obafemi Awolowo",
+                "D": "General Yakubu Gowon"
+              },
+              "answer": "B",
+              "source_page": 26
+            },
+            {
+              "id": 72,
+              "question": "Which national anthem was officially reinstated by law in Nigeria in May 2024?",
+              "options": {
+                "A": "Nigeria, We Hail Thee",
+                "B": "Arise, O Compatriots",
+                "C": "Lift Nigeria High",
+                "D": "Nation First"
+              },
+              "answer": "A",
+              "source_page": 26
+            },
+            {
+              "id": 73,
+              "question": "Which city in Plateau State is famous for historic tin and columbite extraction?",
+              "options": {
+                "A": "Ibadan",
+                "B": "Jos",
+                "C": "Enugu",
+                "D": "Benin City"
+              },
+              "answer": "B",
+              "source_page": 26
+            },
+            {
+              "id": 74,
+              "question": "What constitutional structure forms Nigeria's system of government?",
+              "options": {
+                "A": "Constitutional Monarchy",
+                "B": "Confederal Union",
+                "C": "Unitary Republic",
+                "D": "Federal Republic"
+              },
+              "answer": "D",
+              "source_page": 26
+            },
+            {
+              "id": 75,
+              "question": "Who founded the historic Sokoto Caliphate in 1804?",
+              "options": {
+                "A": "Sheikh Usman dan Fodio",
+                "B": "Sir Ahmadu Bello",
+                "C": "Sultan Muhammadu Bello",
+                "D": "Muhammadu Sanusi"
+              },
+              "answer": "A",
+              "source_page": 26
+            }
+          ]
+        },
+        {
+          "module": 4,
+          "question_range": "76-100",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 76,
+              "question": "How many members make up the Nigerian Senate?",
+              "options": {
+                "A": "106",
+                "B": "109",
+                "C": "108",
+                "D": "114"
+              },
+              "answer": "B",
+              "source_page": 27
+            },
+            {
+              "id": 77,
+              "question": "Which Nigerian state carries the official state slogan 'Light of the Nation'?",
+              "options": {
+                "A": "Enugu",
+                "B": "Anambra",
+                "C": "Imo",
+                "D": "Abia"
+              },
+              "answer": "B",
+              "source_page": 27
+            },
+            {
+              "id": 78,
+              "question": "Nigeria shares land borders with how many countries?",
+              "options": {
+                "A": "4",
+                "B": "5",
+                "C": "6",
+                "D": "7"
+              },
+              "answer": "A",
+              "source_page": 27
+            },
+            {
+              "id": 79,
+              "question": "What does the abbreviation DSS stand for in Nigeria?",
+              "options": {
+                "A": "Directorate of Security Services",
+                "B": "Department of State Services",
+                "C": "Department of Special Services",
+                "D": "Directorate for Security and Strategy"
+              },
+              "answer": "B",
+              "source_page": 27
+            },
+            {
+              "id": 80,
+              "question": "The permanent headquarters of ECOWAS is located in which country?",
+              "options": {
+                "A": "Nigeria",
+                "B": "Ghana",
+                "C": "Togo",
+                "D": "Senegal"
+              },
+              "answer": "A",
+              "source_page": 27
+            },
+            {
+              "id": 81,
+              "question": "Who was Nigeria's military Head of State during the Civil War in 1967–1970?",
+              "options": {
+                "A": "General Yakubu Gowon",
+                "B": "General Chukwuemeka Ojukwu",
+                "C": "General Johnson Aguiyi-Ironsi",
+                "D": "General Murtala Mohammed"
+              },
+              "answer": "A",
+              "source_page": 28
+            },
+            {
+              "id": 82,
+              "question": "Which south-south state in Nigeria has the official slogan 'Glory of All Lands'?",
+              "options": {
+                "A": "Enugu",
+                "B": "Bayelsa",
+                "C": "Delta",
+                "D": "Uyo"
+              },
+              "answer": "B",
+              "source_page": 28
+            },
+            {
+              "id": 83,
+              "question": "The Nigerian Coat of Arms features how many white horses supporting the shield?",
+              "options": {
+                "A": "One",
+                "B": "Two",
+                "C": "Three",
+                "D": "Four"
+              },
+              "answer": "B",
+              "source_page": 28
+            },
+            {
+              "id": 84,
+              "question": "Which river is the longest river in Nigeria?",
+              "options": {
+                "A": "River Benue",
+                "B": "River Cross",
+                "C": "River Ogun",
+                "D": "River Niger"
+              },
+              "answer": "D",
+              "source_page": 28
+            },
+            {
+              "id": 85,
+              "question": "Who was appointed Executive Chairman of the Economic and Financial Crimes Commission (EFCC) in 2023?",
+              "options": {
+                "A": "Abdulrasheed Bawa",
+                "B": "Ola Olukoyede",
+                "C": "Ibrahim Magu",
+                "D": "Nuhu Ribadu"
+              },
+              "answer": "B",
+              "source_page": 28
+            },
+            {
+              "id": 86,
+              "question": "In what year did Nigeria experience its first military coup d'état?",
+              "options": {
+                "A": "1963",
+                "B": "1965",
+                "C": "1966",
+                "D": "1967"
+              },
+              "answer": "C",
+              "source_page": 29
+            },
+            {
+              "id": 87,
+              "question": "Which government agency is statutorily mandated to conduct national population censuses in Nigeria?",
+              "options": {
+                "A": "INEC",
+                "B": "NBS",
+                "C": "NPC (National Population Commission)",
+                "D": "FRSC"
+              },
+              "answer": "C",
+              "source_page": 29
+            },
+            {
+              "id": 88,
+              "question": "In which city is Nigeria's National Assembly situated?",
+              "options": {
+                "A": "Lagos",
+                "B": "Enugu",
+                "C": "Abuja",
+                "D": "Kaduna"
+              },
+              "answer": "C",
+              "source_page": 29
+            },
+            {
+              "id": 89,
+              "question": "Under the Harmonized Retirement Act for Teachers, the retirement age was adjusted to:",
+              "options": {
+                "A": "65 years of age or 40 years of service",
+                "B": "62 years of age or 33 years of service",
+                "C": "55 years of age or 40 years of service",
+                "D": "70 years of age or 50 years of service"
+              },
+              "answer": "A",
+              "source_page": 29
+            },
+            {
+              "id": 90,
+              "question": "Who was appointed Nigeria's first female federal cabinet minister in 1979?",
+              "options": {
+                "A": "Ngozi Okonjo-Iweala",
+                "B": "Kema Chikwe",
+                "C": "Florence Ita-Giwa",
+                "D": "Adenike Ebunoluwa Oyagbola"
+              },
+              "answer": "D",
+              "source_page": 29
+            },
+            {
+              "id": 91,
+              "question": "Which Nigerian university is recognized as the premier (oldest) university institution in the country?",
+              "options": {
+                "A": "University of Benin",
+                "B": "Ahmadu Bello University",
+                "C": "University of Nigeria, Nsukka",
+                "D": "University of Ibadan"
+              },
+              "answer": "D",
+              "source_page": 30
+            },
+            {
+              "id": 92,
+              "question": "Who was the first Nigerian to win a Nobel Prize in Literature?",
+              "options": {
+                "A": "Chinua Achebe",
+                "B": "Wole Soyinka",
+                "C": "Ben Okri",
+                "D": "Ngozi Okonjo-Iweala"
+              },
+              "answer": "B",
+              "source_page": 30
+            },
+            {
+              "id": 93,
+              "question": "Which agency is responsible for enforcing road safety rules and minimizing road crashes in Nigeria?",
+              "options": {
+                "A": "Nigeria Police Force (NPF)",
+                "B": "Federal Road Safety Corps (FRSC)",
+                "C": "Department of State Services (DSS)",
+                "D": "Nigeria Security and Civil Defence Corps (NSCDC)"
+              },
+              "answer": "B",
+              "source_page": 30
+            },
+            {
+              "id": 94,
+              "question": "The official motto 'Centre of Unity' belongs to which federal territory in Nigeria?",
+              "options": {
+                "A": "Niger State",
+                "B": "Kwara State",
+                "C": "Abuja (FCT)",
+                "D": "Kogi State"
+              },
+              "answer": "C",
+              "source_page": 30
+            },
+            {
+              "id": 95,
+              "question": "How many local government areas are constitutionally established in Nigeria?",
+              "options": {
+                "A": "674",
+                "B": "720",
+                "C": "774",
+                "D": "800"
+              },
+              "answer": "C",
+              "source_page": 30
+            },
+            {
+              "id": 96,
+              "question": "What is the standard Value Added Tax (VAT) rate in Nigeria under current fiscal law?",
+              "options": {
+                "A": "5%",
+                "B": "7.5%",
+                "C": "10%",
+                "D": "12.5%"
+              },
+              "answer": "B",
+              "source_page": 31
+            },
+            {
+              "id": 97,
+              "question": "Who was appointed Minister of Finance and Coordinating Minister of the Economy in 2023?",
+              "options": {
+                "A": "Zainab Ahmed",
+                "B": "Wale Edun",
+                "C": "Godwin Emefiele",
+                "D": "Aisha Dahir-Umar"
+              },
+              "answer": "B",
+              "source_page": 31
+            },
+            {
+              "id": 98,
+              "question": "What is the court of final appeal in the Nigerian judicial hierarchy?",
+              "options": {
+                "A": "Court of Appeal",
+                "B": "Federal High Court",
+                "C": "National Industrial Court",
+                "D": "Supreme Court of Nigeria"
+              },
+              "answer": "D",
+              "source_page": 31
+            },
+            {
+              "id": 99,
+              "question": "The National Youth Service Corps (NYSC) was established during the administration of which military leader?",
+              "options": {
+                "A": "General Yakubu Gowon",
+                "B": "General Olusegun Obasanjo",
+                "C": "General Ibrahim Babangida",
+                "D": "General Murtala Mohammed"
+              },
+              "answer": "A",
+              "source_page": 31
+            },
+            {
+              "id": 100,
+              "question": "The current National Assembly of Nigeria inaugurated in June 2023 is the:",
+              "options": {
+                "A": "8th National Assembly",
+                "B": "9th National Assembly",
+                "C": "10th National Assembly",
+                "D": "11th National Assembly"
+              },
+              "answer": "C",
+              "source_page": 31
+            }
+          ]
+        }
+      ]
+    },
+    "english": {
+      "total_questions": 100,
+      "module_count": 4,
+      "modules": [
+        {
+          "module": 1,
+          "question_range": "1-25",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 1,
+              "question": "Which of the following sentences is in the present perfect tense?",
+              "options": {
+                "A": "I am reading a book.",
+                "B": "I have read three books this week.",
+                "C": "I read books every day.",
+                "D": "I will read a book tomorrow."
+              },
+              "answer": "B",
+              "source_page": 32
+            },
+            {
+              "id": 2,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Mischievous",
+                "B": "Mischievious",
+                "C": "Mischevious",
+                "D": "Mischeivous"
+              },
+              "answer": "A",
+              "source_page": 32
+            },
+            {
+              "id": 3,
+              "question": "Fill in the blank: 'The manager demanded that the report _____ immediately.'",
+              "options": {
+                "A": "is completed",
+                "B": "be completed",
+                "C": "was completed",
+                "D": "has been completed"
+              },
+              "answer": "B",
+              "source_page": 32
+            },
+            {
+              "id": 4,
+              "question": "Which of these words is the closest synonym of 'tenacious'?",
+              "options": {
+                "A": "Weak",
+                "B": "Persistent",
+                "C": "Timid",
+                "D": "Hesitant"
+              },
+              "answer": "B",
+              "source_page": 32
+            },
+            {
+              "id": 5,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "One of the boys are missing.",
+                "B": "One of the boys is missing.",
+                "C": "One of the boy is missing.",
+                "D": "One of the boy are missing."
+              },
+              "answer": "B",
+              "source_page": 32
+            },
+            {
+              "id": 6,
+              "question": "Fill in the blank: 'Neither John nor his brothers _____ attending the dinner.'",
+              "options": {
+                "A": "is",
+                "B": "are",
+                "C": "was",
+                "D": "has been"
+              },
+              "answer": "B",
+              "source_page": 33
+            },
+            {
+              "id": 7,
+              "question": "What is the antonym of the word 'frugal'?",
+              "options": {
+                "A": "Economical",
+                "B": "Thrifty",
+                "C": "Extravagant",
+                "D": "Prudent"
+              },
+              "answer": "C",
+              "source_page": 33
+            },
+            {
+              "id": 8,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Bureaucracy",
+                "B": "Beurocracy",
+                "C": "Burocracy",
+                "D": "Bureaucracity"
+              },
+              "answer": "A",
+              "source_page": 33
+            },
+            {
+              "id": 9,
+              "question": "Identify the figure of speech used in: 'The wind whispered through the dark trees.'",
+              "options": {
+                "A": "Metaphor",
+                "B": "Simile",
+                "C": "Personification",
+                "D": "Hyperbole"
+              },
+              "answer": "C",
+              "source_page": 33
+            },
+            {
+              "id": 10,
+              "question": "Fill in the blank: 'She congratulated him _____ his outstanding academic success.'",
+              "options": {
+                "A": "for",
+                "B": "on",
+                "C": "at",
+                "D": "with"
+              },
+              "answer": "B",
+              "source_page": 33
+            },
+            {
+              "id": 11,
+              "question": "Choose the correct question tag: 'You have completed the assignment, _____?'",
+              "options": {
+                "A": "haven't you",
+                "B": "didn't you",
+                "C": "hadn't you",
+                "D": "aren't you"
+              },
+              "answer": "A",
+              "source_page": 34
+            },
+            {
+              "id": 12,
+              "question": "Which word is the closest synonym of 'meticulous'?",
+              "options": {
+                "A": "Careless",
+                "B": "Thorough",
+                "C": "Speedy",
+                "D": "Sluggish"
+              },
+              "answer": "B",
+              "source_page": 34
+            },
+            {
+              "id": 13,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "The teacher told him and I to leave.",
+                "B": "The teacher told him and me to leave.",
+                "C": "The teacher told he and I to leave.",
+                "D": "The teacher told he and me to leave."
+              },
+              "answer": "B",
+              "source_page": 34
+            },
+            {
+              "id": 14,
+              "question": "What is the meaning of the idiom 'to throw in the towel'?",
+              "options": {
+                "A": "To surrender or admit defeat",
+                "B": "To clean up an office mess",
+                "C": "To enter a boxing competition",
+                "D": "To perform laundry duties"
+              },
+              "answer": "A",
+              "source_page": 34
+            },
+            {
+              "id": 15,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Embarrassment",
+                "B": "Embarassment",
+                "C": "Embarrasment",
+                "D": "Embarasment"
+              },
+              "answer": "A",
+              "source_page": 34
+            },
+            {
+              "id": 16,
+              "question": "Fill in the blank: 'He would rather starve than _____ for food.'",
+              "options": {
+                "A": "begging",
+                "B": "beg",
+                "C": "begged",
+                "D": "to beg"
+              },
+              "answer": "B",
+              "source_page": 35
+            },
+            {
+              "id": 17,
+              "question": "Fill in the blank: 'It is high time we _____ decisive action on the issue.'",
+              "options": {
+                "A": "took",
+                "B": "take",
+                "C": "taking",
+                "D": "taken"
+              },
+              "answer": "A",
+              "source_page": 35
+            },
+            {
+              "id": 18,
+              "question": "Which is the standard plural form of 'datum'?",
+              "options": {
+                "A": "Datums",
+                "B": "Data",
+                "C": "Datas",
+                "D": "Datum"
+              },
+              "answer": "B",
+              "source_page": 35
+            },
+            {
+              "id": 19,
+              "question": "What is the meaning of the idiom 'bark up the wrong tree'?",
+              "options": {
+                "A": "To pursue a mistaken line of enquiry or approach",
+                "B": "To complain loudly in public",
+                "C": "To chase someone aggressively",
+                "D": "To create an unnecessary disturbance"
+              },
+              "answer": "A",
+              "source_page": 35
+            },
+            {
+              "id": 20,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "The scissors is on the table.",
+                "B": "The scissors are on the table.",
+                "C": "The scissor is on the table.",
+                "D": "The scissors has been on the table."
+              },
+              "answer": "B",
+              "source_page": 35
+            },
+            {
+              "id": 21,
+              "question": "Fill in the blank: 'By the time we arrived at the venue, the movie _____.'",
+              "options": {
+                "A": "has started",
+                "B": "had started",
+                "C": "started",
+                "D": "starts"
+              },
+              "answer": "B",
+              "source_page": 36
+            },
+            {
+              "id": 22,
+              "question": "Which of these sentences demonstrates correct grammatical parallel structure?",
+              "options": {
+                "A": "She likes reading, to swim, and jogging.",
+                "B": "She likes reading, swimming, and jogging.",
+                "C": "She likes to read, swimming, and jogging.",
+                "D": "She likes reading, swimming, and to jog."
+              },
+              "answer": "B",
+              "source_page": 36
+            },
+            {
+              "id": 23,
+              "question": "Choose the correct word: 'The senior counsel presented a convincing _____ in court.'",
+              "options": {
+                "A": "Cace",
+                "B": "Case",
+                "C": "Cass",
+                "D": "Cas"
+              },
+              "answer": "B",
+              "source_page": 36
+            },
+            {
+              "id": 24,
+              "question": "Which word is the antonym of 'abate'?",
+              "options": {
+                "A": "Diminish",
+                "B": "Increase",
+                "C": "Lessen",
+                "D": "Reduce"
+              },
+              "answer": "B",
+              "source_page": 36
+            },
+            {
+              "id": 25,
+              "question": "Fill in the blank: 'If you _____ harder, you would achieve greater success.'",
+              "options": {
+                "A": "work",
+                "B": "worked",
+                "C": "working",
+                "D": "works"
+              },
+              "answer": "B",
+              "source_page": 36
+            }
+          ]
+        },
+        {
+          "module": 2,
+          "question_range": "26-50",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 26,
+              "question": "Which of these sentences is an example of hyperbole?",
+              "options": {
+                "A": "I have told you a million times.",
+                "B": "The sky is blue today.",
+                "C": "The leaf fell softly to the ground.",
+                "D": "He runs as fast as a cheetah."
+              },
+              "answer": "A",
+              "source_page": 37
+            },
+            {
+              "id": 27,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "Neither the students nor the teacher are ready.",
+                "B": "Neither the students nor the teacher is ready.",
+                "C": "Neither the students or the teacher is ready.",
+                "D": "Neither the students or the teacher are ready."
+              },
+              "answer": "B",
+              "source_page": 37
+            },
+            {
+              "id": 28,
+              "question": "Fill in the blank: 'The judge ruled in favour _____ the defendant.'",
+              "options": {
+                "A": "to",
+                "B": "of",
+                "C": "with",
+                "D": "by"
+              },
+              "answer": "B",
+              "source_page": 37
+            },
+            {
+              "id": 29,
+              "question": "Which word is the closest synonym of 'elated'?",
+              "options": {
+                "A": "Sad",
+                "B": "Joyful",
+                "C": "Angry",
+                "D": "Calm"
+              },
+              "answer": "B",
+              "source_page": 37
+            },
+            {
+              "id": 30,
+              "question": "Which of these is a compound-complex sentence?",
+              "options": {
+                "A": "She went to the market, and she bought fresh fruits.",
+                "B": "Although she was tired, she cooked dinner, and she washed the dishes.",
+                "C": "She went to the market and bought fresh fruits.",
+                "D": "She cooked dinner because she was hungry."
+              },
+              "answer": "B",
+              "source_page": 37
+            },
+            {
+              "id": 31,
+              "question": "Fill in the blank: 'She was so exhausted that she could _____ keep her eyes open.'",
+              "options": {
+                "A": "barely",
+                "B": "rarely",
+                "C": "nearly",
+                "D": "clearly"
+              },
+              "answer": "A",
+              "source_page": 38
+            },
+            {
+              "id": 32,
+              "question": "Which of these expressions is an example of euphemism?",
+              "options": {
+                "A": "'Passed away' instead of 'died'",
+                "B": "'Raining cats and dogs'",
+                "C": "'As white as fresh snow'",
+                "D": "'The walls have ears'"
+              },
+              "answer": "A",
+              "source_page": 38
+            },
+            {
+              "id": 33,
+              "question": "Choose the correct passive voice transformation of: 'They are repairing the highway.'",
+              "options": {
+                "A": "The highway repairs.",
+                "B": "The highway was repaired.",
+                "C": "The highway is being repaired.",
+                "D": "The highway repaired."
+              },
+              "answer": "C",
+              "source_page": 38
+            },
+            {
+              "id": 34,
+              "question": "Fill in the blank: 'This is the first time I _____ Japanese cuisine.'",
+              "options": {
+                "A": "have eaten",
+                "B": "ate",
+                "C": "eat",
+                "D": "eating"
+              },
+              "answer": "A",
+              "source_page": 38
+            },
+            {
+              "id": 35,
+              "question": "Which sentence demonstrates the correct standard usage of 'less' and 'fewer'?",
+              "options": {
+                "A": "There are less people in the hall today.",
+                "B": "I have fewer books and less time to read them.",
+                "C": "There is fewer sugar in the bowl.",
+                "D": "She has less friends than I do."
+              },
+              "answer": "B",
+              "source_page": 38
+            },
+            {
+              "id": 36,
+              "question": "What is the antonym of the word 'generous'?",
+              "options": {
+                "A": "Kind",
+                "B": "Selfish",
+                "C": "Friendly",
+                "D": "Noble"
+              },
+              "answer": "B",
+              "source_page": 39
+            },
+            {
+              "id": 37,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Priviledge",
+                "B": "Privilege",
+                "C": "Previlage",
+                "D": "Prevelege"
+              },
+              "answer": "B",
+              "source_page": 39
+            },
+            {
+              "id": 38,
+              "question": "Fill in the blank: 'The identical twins resemble each other so much that I can hardly tell them _____.'",
+              "options": {
+                "A": "apart",
+                "B": "away",
+                "C": "off",
+                "D": "over"
+              },
+              "answer": "A",
+              "source_page": 39
+            },
+            {
+              "id": 39,
+              "question": "Which word is the closest synonym of 'candid'?",
+              "options": {
+                "A": "Dishonest",
+                "B": "Frank and forthright",
+                "C": "Reserved",
+                "D": "Shy"
+              },
+              "answer": "B",
+              "source_page": 39
+            },
+            {
+              "id": 40,
+              "question": "Which sentence correctly avoids the error of a double negative?",
+              "options": {
+                "A": "I don't need no help.",
+                "B": "We can't hardly wait.",
+                "C": "I haven't seen nothing.",
+                "D": "None — all are double negative errors."
+              },
+              "answer": "D",
+              "source_page": 39
+            },
+            {
+              "id": 41,
+              "question": "Fill in the blank: 'He will not stop interrupting, _____ annoys everyone in the room.'",
+              "options": {
+                "A": "that",
+                "B": "which",
+                "C": "whom",
+                "D": "who"
+              },
+              "answer": "B",
+              "source_page": 40
+            },
+            {
+              "id": 42,
+              "question": "What is the correct meaning of the idiom 'keep an eye on'?",
+              "options": {
+                "A": "To ignore something completely",
+                "B": "To watch or supervise carefully",
+                "C": "To look away quickly",
+                "D": "To close your eyes"
+              },
+              "answer": "B",
+              "source_page": 40
+            },
+            {
+              "id": 43,
+              "question": "Choose the correct verb: 'A bouquet of flowers _____ placed on the dining table.'",
+              "options": {
+                "A": "are",
+                "B": "is",
+                "C": "were",
+                "D": "be"
+              },
+              "answer": "B",
+              "source_page": 40
+            },
+            {
+              "id": 44,
+              "question": "Fill in the blank: 'He has no intention _____ altering his schedule.'",
+              "options": {
+                "A": "to",
+                "B": "in",
+                "C": "of",
+                "D": "for"
+              },
+              "answer": "C",
+              "source_page": 40
+            },
+            {
+              "id": 45,
+              "question": "Which word is the antonym of 'timid'?",
+              "options": {
+                "A": "Bold",
+                "B": "Fearful",
+                "C": "Nervous",
+                "D": "Gentle"
+              },
+              "answer": "A",
+              "source_page": 40
+            },
+            {
+              "id": 46,
+              "question": "Choose the correctly punctuated sentence.",
+              "options": {
+                "A": "My sister who is a doctor, lives abroad.",
+                "B": "My sister, who is a doctor lives abroad.",
+                "C": "My sister, who is a doctor, lives abroad.",
+                "D": "My sister who is a doctor lives abroad."
+              },
+              "answer": "C",
+              "source_page": 41
+            },
+            {
+              "id": 47,
+              "question": "Fill in the blank: 'The outdoor session was postponed _____ the torrential rain.'",
+              "options": {
+                "A": "because",
+                "B": "due to",
+                "C": "owing",
+                "D": "from"
+              },
+              "answer": "B",
+              "source_page": 41
+            },
+            {
+              "id": 48,
+              "question": "Which of these sentences is an example of litotes (affirmation expressed by negating the contrary)?",
+              "options": {
+                "A": "She is not unattractive.",
+                "B": "She is as fast as lightning.",
+                "C": "She cried a river of tears.",
+                "D": "She is the greatest singer alive."
+              },
+              "answer": "A",
+              "source_page": 41
+            },
+            {
+              "id": 49,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "He has been to London last year.",
+                "B": "He went to London last year.",
+                "C": "He goes to London last year.",
+                "D": "He gone to London last year."
+              },
+              "answer": "B",
+              "source_page": 41
+            },
+            {
+              "id": 50,
+              "question": "Fill in the blank: 'Neither of the proposals _____ satisfactory.'",
+              "options": {
+                "A": "are",
+                "B": "is",
+                "C": "were",
+                "D": "being"
+              },
+              "answer": "B",
+              "source_page": 41
+            }
+          ]
+        },
+        {
+          "module": 3,
+          "question_range": "51-75",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 51,
+              "question": "Which word is the closest synonym of 'obsolete'?",
+              "options": {
+                "A": "Outdated",
+                "B": "Modern",
+                "C": "Current",
+                "D": "New"
+              },
+              "answer": "A",
+              "source_page": 42
+            },
+            {
+              "id": 52,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Acommodation",
+                "B": "Accomodation",
+                "C": "Accommodation",
+                "D": "Accomadation"
+              },
+              "answer": "C",
+              "source_page": 42
+            },
+            {
+              "id": 53,
+              "question": "Fill in the blank: 'He arrived late, _____ greatly displeased his supervisor.'",
+              "options": {
+                "A": "which",
+                "B": "that",
+                "C": "who",
+                "D": "whom"
+              },
+              "answer": "A",
+              "source_page": 42
+            },
+            {
+              "id": 54,
+              "question": "Which word is the antonym of 'transparent'?",
+              "options": {
+                "A": "Clear",
+                "B": "Opaque",
+                "C": "Lucid",
+                "D": "Translucent"
+              },
+              "answer": "B",
+              "source_page": 42
+            },
+            {
+              "id": 55,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "Each of the candidates have received a test score.",
+                "B": "Each of the candidates has received a test score.",
+                "C": "Each of the candidate have received a test score.",
+                "D": "Each of the candidate has receive a test score."
+              },
+              "answer": "B",
+              "source_page": 42
+            },
+            {
+              "id": 56,
+              "question": "Identify the figure of speech used in: 'The noisy classroom was a zoo.'",
+              "options": {
+                "A": "Simile",
+                "B": "Metaphor",
+                "C": "Irony",
+                "D": "Oxymoron"
+              },
+              "answer": "B",
+              "source_page": 43
+            },
+            {
+              "id": 57,
+              "question": "Which word is the closest synonym of 'emulate'?",
+              "options": {
+                "A": "Avoid",
+                "B": "Imitate",
+                "C": "Destroy",
+                "D": "Forget"
+              },
+              "answer": "B",
+              "source_page": 43
+            },
+            {
+              "id": 58,
+              "question": "Choose the correct verb: 'She is one of those professionals who _____ always punctual.'",
+              "options": {
+                "A": "is",
+                "B": "are",
+                "C": "was",
+                "D": "has"
+              },
+              "answer": "B",
+              "source_page": 43
+            },
+            {
+              "id": 59,
+              "question": "Fill in the blank: '_____ we begin the session, does anyone have an inquiry?'",
+              "options": {
+                "A": "Before",
+                "B": "Until",
+                "C": "Since",
+                "D": "While"
+              },
+              "answer": "A",
+              "source_page": 43
+            },
+            {
+              "id": 60,
+              "question": "Which word is the antonym of 'scarcity'?",
+              "options": {
+                "A": "Shortage",
+                "B": "Abundance",
+                "C": "Lack",
+                "D": "Deficit"
+              },
+              "answer": "B",
+              "source_page": 43
+            },
+            {
+              "id": 61,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Refference",
+                "B": "Refrence",
+                "C": "Reference",
+                "D": "Referance"
+              },
+              "answer": "C",
+              "source_page": 44
+            },
+            {
+              "id": 62,
+              "question": "Fill in the blank: 'The presentation was so dull that several guests walked _____ before it concluded.'",
+              "options": {
+                "A": "out",
+                "B": "away",
+                "C": "over",
+                "D": "off"
+              },
+              "answer": "A",
+              "source_page": 44
+            },
+            {
+              "id": 63,
+              "question": "Which word is the closest synonym of 'credible'?",
+              "options": {
+                "A": "Believable",
+                "B": "Untrustworthy",
+                "C": "Doubtful",
+                "D": "False"
+              },
+              "answer": "A",
+              "source_page": 44
+            },
+            {
+              "id": 64,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "She has less books than me.",
+                "B": "She has fewer books than I do.",
+                "C": "She has fewer book than me.",
+                "D": "She has less book than I."
+              },
+              "answer": "B",
+              "source_page": 44
+            },
+            {
+              "id": 65,
+              "question": "Fill in the blank: 'The disputing parties resolved the matter _____ bilateral negotiation.'",
+              "options": {
+                "A": "with",
+                "B": "by",
+                "C": "on",
+                "D": "through"
+              },
+              "answer": "D",
+              "source_page": 44
+            },
+            {
+              "id": 66,
+              "question": "Which word is the antonym of 'expand'?",
+              "options": {
+                "A": "Enlarge",
+                "B": "Contract",
+                "C": "Spread",
+                "D": "Extend"
+              },
+              "answer": "B",
+              "source_page": 45
+            },
+            {
+              "id": 67,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Millenium",
+                "B": "Millennium",
+                "C": "Milennium",
+                "D": "Milenium"
+              },
+              "answer": "B",
+              "source_page": 45
+            },
+            {
+              "id": 68,
+              "question": "Fill in the blank: 'She attained her objective _____ sheer dedication and hard work.'",
+              "options": {
+                "A": "with",
+                "B": "through",
+                "C": "by",
+                "D": "owing to"
+              },
+              "answer": "D",
+              "source_page": 45
+            },
+            {
+              "id": 69,
+              "question": "Which word is the closest synonym of 'lucid'?",
+              "options": {
+                "A": "Confusing",
+                "B": "Clear and intelligible",
+                "C": "Complex",
+                "D": "Dark"
+              },
+              "answer": "B",
+              "source_page": 45
+            },
+            {
+              "id": 70,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "There's too much informations in this report.",
+                "B": "There's too many information in this report.",
+                "C": "There is too much information in this report.",
+                "D": "There's too many informations in this report."
+              },
+              "answer": "C",
+              "source_page": 45
+            },
+            {
+              "id": 71,
+              "question": "Fill in the blank: 'He is confident; _____, he still needs to practice.'",
+              "options": {
+                "A": "so",
+                "B": "however",
+                "C": "and",
+                "D": "or"
+              },
+              "answer": "B",
+              "source_page": 46
+            },
+            {
+              "id": 72,
+              "question": "Which word is the antonym of 'arrogant'?",
+              "options": {
+                "A": "Humble",
+                "B": "Proud",
+                "C": "Haughty",
+                "D": "Conceited"
+              },
+              "answer": "A",
+              "source_page": 46
+            },
+            {
+              "id": 73,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Receeve",
+                "B": "Receive",
+                "C": "Recieve",
+                "D": "Recive"
+              },
+              "answer": "B",
+              "source_page": 46
+            },
+            {
+              "id": 74,
+              "question": "Fill in the blank: 'I have been working in this agency _____ five years.'",
+              "options": {
+                "A": "since",
+                "B": "for",
+                "C": "from",
+                "D": "at"
+              },
+              "answer": "B",
+              "source_page": 46
+            },
+            {
+              "id": 75,
+              "question": "Which word is the closest synonym of 'lofty'?",
+              "options": {
+                "A": "Low",
+                "B": "Noble and elevated",
+                "C": "Ordinary",
+                "D": "Common"
+              },
+              "answer": "B",
+              "source_page": 46
+            }
+          ]
+        },
+        {
+          "module": 4,
+          "question_range": "76-100",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 76,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "He plays piano beautifully.",
+                "B": "He plays the piano beautifully.",
+                "C": "He plays a piano beautifully.",
+                "D": "He plays pianos beautifully."
+              },
+              "answer": "B",
+              "source_page": 47
+            },
+            {
+              "id": 77,
+              "question": "Fill in the blank: 'He accepted the evaluation in good _____.'",
+              "options": {
+                "A": "mood",
+                "B": "temper",
+                "C": "spirit",
+                "D": "attitude"
+              },
+              "answer": "C",
+              "source_page": 47
+            },
+            {
+              "id": 78,
+              "question": "Which word is the antonym of 'compulsory'?",
+              "options": {
+                "A": "Required",
+                "B": "Optional",
+                "C": "Mandatory",
+                "D": "Obligatory"
+              },
+              "answer": "B",
+              "source_page": 47
+            },
+            {
+              "id": 79,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Consciense",
+                "B": "Conscience",
+                "C": "Consiense",
+                "D": "Conciense"
+              },
+              "answer": "B",
+              "source_page": 47
+            },
+            {
+              "id": 80,
+              "question": "Fill in the blank: 'She departed early so as to _____ missing the departure.'",
+              "options": {
+                "A": "avoid",
+                "B": "miss",
+                "C": "escape",
+                "D": "prevent"
+              },
+              "answer": "A",
+              "source_page": 47
+            },
+            {
+              "id": 81,
+              "question": "Which word is the closest synonym of 'impeccable'?",
+              "options": {
+                "A": "Flawless",
+                "B": "Faulty",
+                "C": "Defective",
+                "D": "Wrong"
+              },
+              "answer": "A",
+              "source_page": 48
+            },
+            {
+              "id": 82,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "He speaks good English.",
+                "B": "He speaks English good.",
+                "C": "He speak English well.",
+                "D": "He speaks English well."
+              },
+              "answer": "D",
+              "source_page": 48
+            },
+            {
+              "id": 83,
+              "question": "Fill in the blank: 'He persevered with the task _____ the acute pain.'",
+              "options": {
+                "A": "despite",
+                "B": "though",
+                "C": "although",
+                "D": "but"
+              },
+              "answer": "A",
+              "source_page": 48
+            },
+            {
+              "id": 84,
+              "question": "Which word is the antonym of 'ancient'?",
+              "options": {
+                "A": "Modern",
+                "B": "Old",
+                "C": "Antique",
+                "D": "Historic"
+              },
+              "answer": "A",
+              "source_page": 48
+            },
+            {
+              "id": 85,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Exagerate",
+                "B": "Exagerrate",
+                "C": "Exaggerate",
+                "D": "Exaggerrate"
+              },
+              "answer": "C",
+              "source_page": 48
+            },
+            {
+              "id": 86,
+              "question": "Fill in the blank: 'She has an uncanny ability to _____ human emotions.'",
+              "options": {
+                "A": "read",
+                "B": "reads",
+                "C": "reading",
+                "D": "reader"
+              },
+              "answer": "A",
+              "source_page": 49
+            },
+            {
+              "id": 87,
+              "question": "Which word is the closest synonym of 'feeble'?",
+              "options": {
+                "A": "Weak",
+                "B": "Strong",
+                "C": "Powerful",
+                "D": "Mighty"
+              },
+              "answer": "A",
+              "source_page": 49
+            },
+            {
+              "id": 88,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "I enjoy to swim.",
+                "B": "I enjoy swimming.",
+                "C": "I enjoy swim.",
+                "D": "I enjoy swam."
+              },
+              "answer": "B",
+              "source_page": 49
+            },
+            {
+              "id": 89,
+              "question": "Fill in the blank: 'The outdoor excursion was canceled _____ the unfavorable weather.'",
+              "options": {
+                "A": "because",
+                "B": "due to",
+                "C": "for",
+                "D": "from"
+              },
+              "answer": "B",
+              "source_page": 49
+            },
+            {
+              "id": 90,
+              "question": "Which word is the antonym of 'benevolent'?",
+              "options": {
+                "A": "Kind",
+                "B": "Cruel",
+                "C": "Generous",
+                "D": "Compassionate"
+              },
+              "answer": "B",
+              "source_page": 49
+            },
+            {
+              "id": 91,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Harass",
+                "B": "Harrass",
+                "C": "Haras",
+                "D": "Harras"
+              },
+              "answer": "A",
+              "source_page": 50
+            },
+            {
+              "id": 92,
+              "question": "Fill in the blank: 'He is the author _____ wrote that renowned historical novel.'",
+              "options": {
+                "A": "which",
+                "B": "who",
+                "C": "whom",
+                "D": "whose"
+              },
+              "answer": "B",
+              "source_page": 50
+            },
+            {
+              "id": 93,
+              "question": "Which word is the closest synonym of 'ephemeral'?",
+              "options": {
+                "A": "Lasting",
+                "B": "Fleeting and transient",
+                "C": "Enduring",
+                "D": "Permanent"
+              },
+              "answer": "B",
+              "source_page": 50
+            },
+            {
+              "id": 94,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "The news are very alarming.",
+                "B": "The news is very alarming.",
+                "C": "The news have been alarming.",
+                "D": "The news were alarming."
+              },
+              "answer": "B",
+              "source_page": 50
+            },
+            {
+              "id": 95,
+              "question": "Fill in the blank: 'She is exceptionally talented _____ playing chess.'",
+              "options": {
+                "A": "at",
+                "B": "in",
+                "C": "on",
+                "D": "for"
+              },
+              "answer": "A",
+              "source_page": 50
+            },
+            {
+              "id": 96,
+              "question": "Which word is the antonym of 'affirm'?",
+              "options": {
+                "A": "Confirm",
+                "B": "Deny",
+                "C": "Assert",
+                "D": "Approve"
+              },
+              "answer": "B",
+              "source_page": 51
+            },
+            {
+              "id": 97,
+              "question": "Choose the correctly spelled word.",
+              "options": {
+                "A": "Necesary",
+                "B": "Necessary",
+                "C": "Necessay",
+                "D": "Nescessary"
+              },
+              "answer": "B",
+              "source_page": 51
+            },
+            {
+              "id": 98,
+              "question": "Fill in the blank: 'The tragedy was written _____ William Shakespeare.'",
+              "options": {
+                "A": "by",
+                "B": "from",
+                "C": "at",
+                "D": "in"
+              },
+              "answer": "A",
+              "source_page": 51
+            },
+            {
+              "id": 99,
+              "question": "Which word is the closest synonym of 'reliable'?",
+              "options": {
+                "A": "Trustworthy",
+                "B": "Doubtful",
+                "C": "Uncertain",
+                "D": "Dishonest"
+              },
+              "answer": "A",
+              "source_page": 51
+            },
+            {
+              "id": 100,
+              "question": "Choose the grammatically correct sentence.",
+              "options": {
+                "A": "Mathematics are my favourite subject.",
+                "B": "Mathematics is my favourite subject.",
+                "C": "Mathematics were my favourite subject.",
+                "D": "Mathematics have been my favourite subject."
+              },
+              "answer": "B",
+              "source_page": 51
+            }
+          ]
+        }
+      ]
+    },
+    "mathematics": {
+      "total_questions": 100,
+      "module_count": 4,
+      "modules": [
+        {
+          "module": 1,
+          "question_range": "1-25",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 1,
+              "question": "A baker sells loaves of bread at ₦250 each. He sells 48 loaves in a day and gives a 10% discount to every third customer who buys one loaf. How much total revenue does he make?",
+              "options": {
+                "A": "₦10,800",
+                "B": "₦11,400",
+                "C": "₦11,600",
+                "D": "₦12,000"
+              },
+              "answer": "C",
+              "source_page": 52
+            },
+            {
+              "id": 2,
+              "question": "A train departs from City A at 7:00 AM traveling at 80 km/h. Another train leaves City B, which is 240 km away, at 9:00 AM traveling toward City A at 100 km/h. At what time will the two trains meet?",
+              "options": {
+                "A": "11:00 AM",
+                "B": "10:48 AM",
+                "C": "10:36 AM",
+                "D": "10:24 AM"
+              },
+              "answer": "D",
+              "source_page": 52
+            },
+            {
+              "id": 3,
+              "question": "Miriam invests ₦500,000 in a fixed deposit account earning 8% annual compound interest. How much will she have after 3 years? (Round to the nearest naira.)",
+              "options": {
+                "A": "₦629,856",
+                "B": "₦628,000",
+                "C": "₦650,000",
+                "D": "₦612,000"
+              },
+              "answer": "A",
+              "source_page": 52
+            },
+            {
+              "id": 4,
+              "question": "A rectangular garden has a length that is 3 times its width. If the perimeter is 64 metres, what is the area of the garden?",
+              "options": {
+                "A": "192 m²",
+                "B": "128 m²",
+                "C": "96 m²",
+                "D": "144 m²"
+              },
+              "answer": "C",
+              "source_page": 53
+            },
+            {
+              "id": 5,
+              "question": "Tunde buys 3 shirts and 2 trousers for ₦17,000. If each shirt costs ₦3,000 and all trousers cost the same price, what is the price of one trouser?",
+              "options": {
+                "A": "₦3,500",
+                "B": "₦4,000",
+                "C": "₦4,500",
+                "D": "₦5,000"
+              },
+              "answer": "B",
+              "source_page": 53
+            },
+            {
+              "id": 6,
+              "question": "In a competition, the winner scores twice the points of the second-place contestant, and the third-place contestant scores half the points of second place. If the total points awarded is 105, how many points did the second-place contestant receive?",
+              "options": {
+                "A": "30",
+                "B": "35",
+                "C": "25",
+                "D": "40"
+              },
+              "answer": "A",
+              "source_page": 53
+            },
+            {
+              "id": 7,
+              "question": "A farmer planted 150 apple trees. 20% died in the first year, and 10% of those remaining died in the second year. How many trees survived after two years?",
+              "options": {
+                "A": "108",
+                "B": "120",
+                "C": "96",
+                "D": "112"
+              },
+              "answer": "A",
+              "source_page": 53
+            },
+            {
+              "id": 8,
+              "question": "During a charity auction, a painting's price increased by 25% in each of 3 consecutive bids. If the final price was ₦15,625, what was the original price?",
+              "options": {
+                "A": "₦8,000",
+                "B": "₦9,000",
+                "C": "₦10,000",
+                "D": "₦11,000"
+              },
+              "answer": "A",
+              "source_page": 53
+            },
+            {
+              "id": 9,
+              "question": "A company's profits doubled every year for 4 years. If the profit in the fourth year was ₦256 million, what was the profit in the first year?",
+              "options": {
+                "A": "₦16 million",
+                "B": "₦32 million",
+                "C": "₦64 million",
+                "D": "₦128 million"
+              },
+              "answer": "B",
+              "source_page": 54
+            },
+            {
+              "id": 10,
+              "question": "A cylindrical tank with radius 3 m and height 5 m is filled with water. If 15% of the water is drained, what volume of water remains? (Use π ≈ 3.14)",
+              "options": {
+                "A": "119.79 m³",
+                "B": "100.24 m³",
+                "C": "120.75 m³",
+                "D": "119.00 m³"
+              },
+              "answer": "A",
+              "source_page": 54
+            },
+            {
+              "id": 11,
+              "question": "A bookstore sells novels at ₦2,500 each and textbooks at ₦4,000 each. If Chika buys 5 novels and some textbooks for a total of ₦27,500, how many textbooks did she buy?",
+              "options": {
+                "A": "3",
+                "B": "4",
+                "C": "5",
+                "D": "2"
+              },
+              "answer": "A",
+              "source_page": 54
+            },
+            {
+              "id": 12,
+              "question": "A trader sold a phone for ₦90,000, making a 20% profit. What was the original cost price of the phone?",
+              "options": {
+                "A": "₦72,000",
+                "B": "₦75,000",
+                "C": "₦80,000",
+                "D": "₦85,000"
+              },
+              "answer": "B",
+              "source_page": 54
+            },
+            {
+              "id": 13,
+              "question": "A water tank has a capacity of 1,500 litres. If it is filled at the rate of 12 litres per minute, how long will it take to fill the tank completely?",
+              "options": {
+                "A": "120 minutes",
+                "B": "130 minutes",
+                "C": "125 minutes",
+                "D": "135 minutes"
+              },
+              "answer": "C",
+              "source_page": 55
+            },
+            {
+              "id": 14,
+              "question": "A household consumes electricity at the rate of 2.5 kWh per day. If the tariff is ₦60 per kWh, what is the household electricity bill for 30 days?",
+              "options": {
+                "A": "₦3,600",
+                "B": "₦5,000",
+                "C": "₦4,500",
+                "D": "₦3,500"
+              },
+              "answer": "C",
+              "source_page": 55
+            },
+            {
+              "id": 15,
+              "question": "A merchant mixes two grades of rice: one costing ₦700/kg and another costing ₦500/kg. He mixes 6 kg of the first with 4 kg of the second. What is the average price per kilogram of the mixture?",
+              "options": {
+                "A": "₦620",
+                "B": "₦640",
+                "C": "₦660",
+                "D": "₦680"
+              },
+              "answer": "A",
+              "source_page": 55
+            },
+            {
+              "id": 16,
+              "question": "A car depreciates by 20% each year. If its current value is ₦768,000 after 2 years, what was its original purchase price?",
+              "options": {
+                "A": "₦1,000,000",
+                "B": "₦1,050,000",
+                "C": "₦1,200,000",
+                "D": "₦1,100,000"
+              },
+              "answer": "A",
+              "source_page": 55
+            },
+            {
+              "id": 17,
+              "question": "A class has 40 students. If 60% passed Mathematics, 70% passed English, and 10 students failed both subjects, how many students passed at least one subject?",
+              "options": {
+                "A": "30",
+                "B": "22",
+                "C": "34",
+                "D": "36"
+              },
+              "answer": "A",
+              "source_page": 56
+            },
+            {
+              "id": 18,
+              "question": "A farmer harvested 2,400 yams and stored them in three barns in the ratio 2:3:4. How many yams were stored in the largest barn?",
+              "options": {
+                "A": "800",
+                "B": "900",
+                "C": "1,067",
+                "D": "1,200"
+              },
+              "answer": "C",
+              "source_page": 56
+            },
+            {
+              "id": 19,
+              "question": "Seyi saved ₦2,500 each month for a full year in a cooperative society. The cooperative pays 5% annual interest on total savings at year-end. How much will Seyi have altogether?",
+              "options": {
+                "A": "₦31,500",
+                "B": "₦31,875",
+                "C": "₦30,000",
+                "D": "₦32,000"
+              },
+              "answer": "A",
+              "source_page": 56
+            },
+            {
+              "id": 20,
+              "question": "An alloy is made by mixing gold and copper in the ratio 3:5. If the total weight of the alloy is 40 g, how much copper is contained in the alloy?",
+              "options": {
+                "A": "20 g",
+                "B": "24 g",
+                "C": "25 g",
+                "D": "30 g"
+              },
+              "answer": "B",
+              "source_page": 56
+            },
+            {
+              "id": 21,
+              "question": "If 2x + 5 = 17, what is the value of x?",
+              "options": {
+                "A": "6",
+                "B": "8",
+                "C": "4",
+                "D": "3"
+              },
+              "answer": "A",
+              "source_page": 57
+            },
+            {
+              "id": 22,
+              "question": "Simplify: (3x² − 2x + 4) − (x² + 5x − 1)",
+              "options": {
+                "A": "2x² − 7x + 5",
+                "B": "4x² + 3x + 3",
+                "C": "2x² + 3x + 3",
+                "D": "4x² − 3x + 5"
+              },
+              "answer": "A",
+              "source_page": 57
+            },
+            {
+              "id": 23,
+              "question": "What is the value of log₃(81)?",
+              "options": {
+                "A": "3",
+                "B": "4",
+                "C": "5",
+                "D": "6"
+              },
+              "answer": "B",
+              "source_page": 57
+            },
+            {
+              "id": 24,
+              "question": "Solve for x: 5/(x − 2) = 1",
+              "options": {
+                "A": "1",
+                "B": "5",
+                "C": "2",
+                "D": "7"
+              },
+              "answer": "D",
+              "source_page": 57
+            },
+            {
+              "id": 25,
+              "question": "What is the solution set of the inequality 2x − 3 < 7?",
+              "options": {
+                "A": "x < 4",
+                "B": "x > 4",
+                "C": "x < 5",
+                "D": "x < 2"
+              },
+              "answer": "C",
+              "source_page": 57
+            }
+          ]
+        },
+        {
+          "module": 2,
+          "question_range": "26-50",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 26,
+              "question": "Evaluate: √(49 + 16)",
+              "options": {
+                "A": "7",
+                "B": "√65",
+                "C": "8",
+                "D": "10"
+              },
+              "answer": "B",
+              "source_page": 58
+            },
+            {
+              "id": 27,
+              "question": "A number is increased by 20% and then decreased by 20%. What is the overall net percentage change?",
+              "options": {
+                "A": "No change",
+                "B": "Increase of 4%",
+                "C": "Decrease of 4%",
+                "D": "Decrease of 1%"
+              },
+              "answer": "C",
+              "source_page": 58
+            },
+            {
+              "id": 28,
+              "question": "If f(x) = 2x² − 3x + 1, find f(2).",
+              "options": {
+                "A": "3",
+                "B": "5",
+                "C": "7",
+                "D": "1"
+              },
+              "answer": "A",
+              "source_page": 58
+            },
+            {
+              "id": 29,
+              "question": "Factorise completely: x² − 9x + 20",
+              "options": {
+                "A": "(x + 5)(x − 4)",
+                "B": "(x − 5)(x − 4)",
+                "C": "(x − 10)(x − 2)",
+                "D": "(x − 2)(x − 10)"
+              },
+              "answer": "B",
+              "source_page": 58
+            },
+            {
+              "id": 30,
+              "question": "Evaluate: 7! ÷ (5! × 2!)",
+              "options": {
+                "A": "21",
+                "B": "42",
+                "C": "35",
+                "D": "28"
+              },
+              "answer": "A",
+              "source_page": 58
+            },
+            {
+              "id": 31,
+              "question": "Solve for x: 3(x − 2) = 2x + 4",
+              "options": {
+                "A": "8",
+                "B": "10",
+                "C": "6",
+                "D": "4"
+              },
+              "answer": "B",
+              "source_page": 59
+            },
+            {
+              "id": 32,
+              "question": "If sin θ = 0.5 and 0° < θ < 90°, what is the value of θ?",
+              "options": {
+                "A": "60°",
+                "B": "45°",
+                "C": "30°",
+                "D": "90°"
+              },
+              "answer": "C",
+              "source_page": 59
+            },
+            {
+              "id": 33,
+              "question": "What is the value of 2 × 3 + 6 ÷ 2?",
+              "options": {
+                "A": "4",
+                "B": "6",
+                "C": "9",
+                "D": "9"
+              },
+              "answer": "D",
+              "source_page": 59
+            },
+            {
+              "id": 34,
+              "question": "Evaluate: (x² − 16) ÷ (x − 4)",
+              "options": {
+                "A": "x − 4",
+                "B": "x + 4",
+                "C": "x − 4",
+                "D": "x − 2"
+              },
+              "answer": "B",
+              "source_page": 59
+            },
+            {
+              "id": 35,
+              "question": "What is the sum of the interior angles of a regular hexagon?",
+              "options": {
+                "A": "540°",
+                "B": "720°",
+                "C": "900°",
+                "D": "1,080°"
+              },
+              "answer": "B",
+              "source_page": 59
+            },
+            {
+              "id": 36,
+              "question": "What is the smallest positive number that is divisible by both 3 and 4?",
+              "options": {
+                "A": "12",
+                "B": "24",
+                "C": "6",
+                "D": "48"
+              },
+              "answer": "A",
+              "source_page": 60
+            },
+            {
+              "id": 37,
+              "question": "If the mean of five numbers is 18, what is their total sum?",
+              "options": {
+                "A": "90",
+                "B": "100",
+                "C": "80",
+                "D": "95"
+              },
+              "answer": "A",
+              "source_page": 60
+            },
+            {
+              "id": 38,
+              "question": "Factorise: 4x² − 25",
+              "options": {
+                "A": "(2x − 5)(2x + 5)",
+                "B": "(2x − 25)(2x + 1)",
+                "C": "(4x − 5)(x + 5)",
+                "D": "(x − 5)(x + 5)"
+              },
+              "answer": "A",
+              "source_page": 60
+            },
+            {
+              "id": 39,
+              "question": "Solve for x: x² = 49",
+              "options": {
+                "A": "7",
+                "B": "−7",
+                "C": "±7",
+                "D": "0"
+              },
+              "answer": "C",
+              "source_page": 60
+            },
+            {
+              "id": 40,
+              "question": "What is the slope of the line passing through the points (2, 3) and (6, 11)?",
+              "options": {
+                "A": "2",
+                "B": "3",
+                "C": "4",
+                "D": "1"
+              },
+              "answer": "A",
+              "source_page": 60
+            },
+            {
+              "id": 41,
+              "question": "Simplify: (3x²y)(2xy³)",
+              "options": {
+                "A": "6x³y⁴",
+                "B": "6x³y⁴",
+                "C": "5x³y⁴",
+                "D": "6x²y⁴"
+              },
+              "answer": "A",
+              "source_page": 61
+            },
+            {
+              "id": 42,
+              "question": "What is the value of log₁₀(1,000)?",
+              "options": {
+                "A": "1",
+                "B": "3",
+                "C": "10",
+                "D": "100"
+              },
+              "answer": "B",
+              "source_page": 61
+            },
+            {
+              "id": 43,
+              "question": "If f(x) = 2x² − 3x + 5, find f(2).",
+              "options": {
+                "A": "7",
+                "B": "9",
+                "C": "11",
+                "D": "15"
+              },
+              "answer": "A",
+              "source_page": 61
+            },
+            {
+              "id": 44,
+              "question": "What is the solution set of the inequality 5x − 3 < 2x + 6?",
+              "options": {
+                "A": "x > 3",
+                "B": "x < 3",
+                "C": "x ≥ 3",
+                "D": "x ≤ 3"
+              },
+              "answer": "B",
+              "source_page": 61
+            },
+            {
+              "id": 45,
+              "question": "Find the determinant of the matrix: |2  3| |5  4|",
+              "options": {
+                "A": "−7",
+                "B": "7",
+                "C": "−8",
+                "D": "23"
+              },
+              "answer": "A",
+              "source_page": 61
+            },
+            {
+              "id": 46,
+              "question": "If the area of a circle is 49π cm², what is the radius of the circle?",
+              "options": {
+                "A": "7 cm",
+                "B": "14 cm",
+                "C": "3.5 cm",
+                "D": "10 cm"
+              },
+              "answer": "A",
+              "source_page": 62
+            },
+            {
+              "id": 47,
+              "question": "What is the median of the data set: 7, 2, 9, 5, 6?",
+              "options": {
+                "A": "5",
+                "B": "6",
+                "C": "7",
+                "D": "9"
+              },
+              "answer": "B",
+              "source_page": 62
+            },
+            {
+              "id": 48,
+              "question": "Simplify: (x² − 9) ÷ (x − 3)",
+              "options": {
+                "A": "x + 3",
+                "B": "x − 3",
+                "C": "x² − 3",
+                "D": "x + 9"
+              },
+              "answer": "A",
+              "source_page": 62
+            },
+            {
+              "id": 49,
+              "question": "If a = 2 and b = −3, evaluate a² − 2ab + b².",
+              "options": {
+                "A": "8",
+                "B": "25",
+                "C": "16",
+                "D": "36"
+              },
+              "answer": "B",
+              "source_page": 62
+            },
+            {
+              "id": 50,
+              "question": "The volume of a cube is 125 cm³. What is its total surface area?",
+              "options": {
+                "A": "150 cm²",
+                "B": "125 cm²",
+                "C": "100 cm²",
+                "D": "75 cm²"
+              },
+              "answer": "A",
+              "source_page": 62
+            }
+          ]
+        },
+        {
+          "module": 3,
+          "question_range": "51-75",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 51,
+              "question": "A rectangular garden is 3 times as long as it is wide. If the perimeter is 64 metres, what is the area of the garden?",
+              "options": {
+                "A": "96 m²",
+                "B": "192 m²",
+                "C": "128 m²",
+                "D": "160 m²"
+              },
+              "answer": "B",
+              "source_page": 63
+            },
+            {
+              "id": 52,
+              "question": "Tolu bought 5 notebooks at ₦x each and sold them all for ₦1,250, making a profit of ₦50 per notebook. What is the value of x?",
+              "options": {
+                "A": "₦200",
+                "B": "₦250",
+                "C": "₦300",
+                "D": "₦150"
+              },
+              "answer": "A",
+              "source_page": 63
+            },
+            {
+              "id": 53,
+              "question": "A water tank can be filled in 6 hours by pipe A and emptied in 9 hours by pipe B. If both pipes are opened together, how long will it take to fill the tank?",
+              "options": {
+                "A": "18 hours",
+                "B": "12 hours",
+                "C": "9 hours",
+                "D": "18 hours"
+              },
+              "answer": "D",
+              "source_page": 63
+            },
+            {
+              "id": 54,
+              "question": "A man bought a car for ₦850,000 and sold it for ₦765,000. What is his percentage loss?",
+              "options": {
+                "A": "10%",
+                "B": "15%",
+                "C": "12%",
+                "D": "8%"
+              },
+              "answer": "A",
+              "source_page": 63
+            },
+            {
+              "id": 55,
+              "question": "Divide 180 in the ratio 2:3:4. What is the largest share?",
+              "options": {
+                "A": "40",
+                "B": "60",
+                "C": "80",
+                "D": "100"
+              },
+              "answer": "C",
+              "source_page": 63
+            },
+            {
+              "id": 56,
+              "question": "A car travels 300 km in 4 hours. What is the speed of the car in km/h?",
+              "options": {
+                "A": "60 km/h",
+                "B": "70 km/h",
+                "C": "75 km/h",
+                "D": "80 km/h"
+              },
+              "answer": "C",
+              "source_page": 64
+            },
+            {
+              "id": 57,
+              "question": "If 3 workers can complete a task in 12 days, how many days will 9 workers take to complete the same task?",
+              "options": {
+                "A": "4 days",
+                "B": "6 days",
+                "C": "8 days",
+                "D": "3 days"
+              },
+              "answer": "A",
+              "source_page": 64
+            },
+            {
+              "id": 58,
+              "question": "The difference of two numbers is 14 and their sum is 46. What are the two numbers?",
+              "options": {
+                "A": "30 and 16",
+                "B": "32 and 14",
+                "C": "28 and 18",
+                "D": "34 and 12"
+              },
+              "answer": "A",
+              "source_page": 64
+            },
+            {
+              "id": 59,
+              "question": "A shopkeeper sold 120 items at ₦500 each, with a profit margin of 25%. What was the total cost price of all 120 items?",
+              "options": {
+                "A": "₦48,000",
+                "B": "₦54,000",
+                "C": "₦60,000",
+                "D": "₦72,000"
+              },
+              "answer": "A",
+              "source_page": 64
+            },
+            {
+              "id": 60,
+              "question": "What is 15% of 840?",
+              "options": {
+                "A": "126",
+                "B": "120",
+                "C": "130",
+                "D": "140"
+              },
+              "answer": "A",
+              "source_page": 64
+            },
+            {
+              "id": 61,
+              "question": "A trader sells oranges in packs of 12. If she sells 18 packs in a day, how many oranges does she sell altogether?",
+              "options": {
+                "A": "216",
+                "B": "224",
+                "C": "210",
+                "D": "230"
+              },
+              "answer": "A",
+              "source_page": 65
+            },
+            {
+              "id": 62,
+              "question": "An overhead tank holds 90 litres of water and takes 15 minutes to fill. How much water flows in per minute?",
+              "options": {
+                "A": "8 litres",
+                "B": "5 litres",
+                "C": "6 litres",
+                "D": "7 litres"
+              },
+              "answer": "C",
+              "source_page": 65
+            },
+            {
+              "id": 63,
+              "question": "A bus consumes 10 litres of fuel every 25 km. How much fuel will it need to cover 100 km?",
+              "options": {
+                "A": "30 litres",
+                "B": "35 litres",
+                "C": "40 litres",
+                "D": "50 litres"
+              },
+              "answer": "C",
+              "source_page": 65
+            },
+            {
+              "id": 64,
+              "question": "A woman earns ₦1,200 daily. How much will she earn in a leap year if she works every single day?",
+              "options": {
+                "A": "₦438,000",
+                "B": "₦437,000",
+                "C": "₦440,000",
+                "D": "₦439,200"
+              },
+              "answer": "D",
+              "source_page": 65
+            },
+            {
+              "id": 65,
+              "question": "A student scored 75, 80, 78, and 87 in four subjects. What is the student's average score?",
+              "options": {
+                "A": "80",
+                "B": "78",
+                "C": "82",
+                "D": "77"
+              },
+              "answer": "A",
+              "source_page": 65
+            },
+            {
+              "id": 66,
+              "question": "A building has 12 floors, each with 16 windows. How many windows are there in total?",
+              "options": {
+                "A": "192",
+                "B": "180",
+                "C": "200",
+                "D": "196"
+              },
+              "answer": "A",
+              "source_page": 66
+            },
+            {
+              "id": 67,
+              "question": "A shopkeeper increased the price of a product from ₦1,500 to ₦1,800. What is the percentage increase?",
+              "options": {
+                "A": "15%",
+                "B": "18%",
+                "C": "20%",
+                "D": "25%"
+              },
+              "answer": "C",
+              "source_page": 66
+            },
+            {
+              "id": 68,
+              "question": "A wall clock gains 5 minutes every hour. After 12 hours, how many minutes ahead of the correct time will the clock show?",
+              "options": {
+                "A": "60 minutes",
+                "B": "55 minutes",
+                "C": "65 minutes",
+                "D": "70 minutes"
+              },
+              "answer": "A",
+              "source_page": 66
+            },
+            {
+              "id": 69,
+              "question": "A rectangular hall is 25 m long and 18 m wide. What is its area in square metres?",
+              "options": {
+                "A": "450 m²",
+                "B": "460 m²",
+                "C": "470 m²",
+                "D": "480 m²"
+              },
+              "answer": "A",
+              "source_page": 66
+            },
+            {
+              "id": 70,
+              "question": "A bank offers 5% simple interest per year. How much interest is earned on ₦40,000 in 2 years?",
+              "options": {
+                "A": "₦3,000",
+                "B": "₦4,000",
+                "C": "₦5,000",
+                "D": "₦6,000"
+              },
+              "answer": "B",
+              "source_page": 66
+            },
+            {
+              "id": 71,
+              "question": "A family bought 3 packs of rice. Each pack weighs 12.5 kg. What is the total weight of the rice?",
+              "options": {
+                "A": "35.5 kg",
+                "B": "37.5 kg",
+                "C": "36.5 kg",
+                "D": "38.5 kg"
+              },
+              "answer": "B",
+              "source_page": 67
+            },
+            {
+              "id": 72,
+              "question": "A motorist drives at a constant speed of 60 km/h. How long will it take to travel a distance of 240 km?",
+              "options": {
+                "A": "3 hours",
+                "B": "5 hours",
+                "C": "4 hours",
+                "D": "6 hours"
+              },
+              "answer": "C",
+              "source_page": 67
+            },
+            {
+              "id": 73,
+              "question": "A tank holds 1,000 litres of water. If 250 litres are consumed daily, in how many days will the tank be completely empty?",
+              "options": {
+                "A": "5 days",
+                "B": "3 days",
+                "C": "4 days",
+                "D": "6 days"
+              },
+              "answer": "C",
+              "source_page": 67
+            },
+            {
+              "id": 74,
+              "question": "The cost of 8 metres of cloth is ₦2,400. What is the cost of 5 metres of the same cloth?",
+              "options": {
+                "A": "₦1,500",
+                "B": "₦1,200",
+                "C": "₦1,600",
+                "D": "₦1,800"
+              },
+              "answer": "A",
+              "source_page": 67
+            },
+            {
+              "id": 75,
+              "question": "A boy spends 25% of his total savings on textbooks. If he has ₦2,000, how much does he spend on textbooks?",
+              "options": {
+                "A": "₦500",
+                "B": "₦400",
+                "C": "₦600",
+                "D": "₦300"
+              },
+              "answer": "A",
+              "source_page": 67
+            }
+          ]
+        },
+        {
+          "module": 4,
+          "question_range": "76-100",
+          "question_count": 25,
+          "questions": [
+            {
+              "id": 76,
+              "question": "A rectangular farm has a length of 80 m and a width of 60 m. What is its perimeter?",
+              "options": {
+                "A": "260 m",
+                "B": "280 m",
+                "C": "300 m",
+                "D": "320 m"
+              },
+              "answer": "C",
+              "source_page": 68
+            },
+            {
+              "id": 77,
+              "question": "A trader made a profit of ₦12,000 on a sale of ₦60,000. What is the profit percentage?",
+              "options": {
+                "A": "10%",
+                "B": "20%",
+                "C": "25%",
+                "D": "15%"
+              },
+              "answer": "B",
+              "source_page": 68
+            },
+            {
+              "id": 78,
+              "question": "A farmer divides 120 eggs equally into crates of 10. How many crates does the farmer fill?",
+              "options": {
+                "A": "10",
+                "B": "11",
+                "C": "12",
+                "D": "13"
+              },
+              "answer": "C",
+              "source_page": 68
+            },
+            {
+              "id": 79,
+              "question": "A cyclist covers 90 km in 3 hours. What is the cyclist's average speed?",
+              "options": {
+                "A": "30 km/h",
+                "B": "25 km/h",
+                "C": "35 km/h",
+                "D": "40 km/h"
+              },
+              "answer": "A",
+              "source_page": 68
+            },
+            {
+              "id": 80,
+              "question": "A phone originally priced at ₦45,000 is now sold at a 10% discount. What is the new selling price?",
+              "options": {
+                "A": "₦40,500",
+                "B": "₦42,000",
+                "C": "₦43,500",
+                "D": "₦41,000"
+              },
+              "answer": "A",
+              "source_page": 68
+            },
+            {
+              "id": 81,
+              "question": "What is the value of 3² + 4²?",
+              "options": {
+                "A": "12",
+                "B": "16",
+                "C": "25",
+                "D": "49"
+              },
+              "answer": "C",
+              "source_page": 69
+            },
+            {
+              "id": 82,
+              "question": "Simplify: (2x + 3)(x − 4)",
+              "options": {
+                "A": "2x² − 8x + 3x − 12",
+                "B": "2x² − 5x − 12",
+                "C": "2x² + 5x − 12",
+                "D": "2x² − x + 12"
+              },
+              "answer": "B",
+              "source_page": 69
+            },
+            {
+              "id": 83,
+              "question": "Solve for x: 2x − 5 = 3x + 4",
+              "options": {
+                "A": "x = −9",
+                "B": "x = 9",
+                "C": "x = −1",
+                "D": "x = 1"
+              },
+              "answer": "A",
+              "source_page": 69
+            },
+            {
+              "id": 84,
+              "question": "Find the LCM of 12, 18, and 30.",
+              "options": {
+                "A": "60",
+                "B": "90",
+                "C": "120",
+                "D": "180"
+              },
+              "answer": "B",
+              "source_page": 69
+            },
+            {
+              "id": 85,
+              "question": "Evaluate: √49 + √36",
+              "options": {
+                "A": "13",
+                "B": "12",
+                "C": "14",
+                "D": "15"
+              },
+              "answer": "A",
+              "source_page": 69
+            },
+            {
+              "id": 86,
+              "question": "Convert 0.125 to its simplest fraction form.",
+              "options": {
+                "A": "1/6",
+                "B": "1/8",
+                "C": "1/4",
+                "D": "1/10"
+              },
+              "answer": "B",
+              "source_page": 70
+            },
+            {
+              "id": 87,
+              "question": "Simplify: 4/16",
+              "options": {
+                "A": "1/5",
+                "B": "1/2",
+                "C": "1/4",
+                "D": "1/3"
+              },
+              "answer": "C",
+              "source_page": 70
+            },
+            {
+              "id": 88,
+              "question": "Find the positive value of x in the equation: x² = 81",
+              "options": {
+                "A": "x = 8",
+                "B": "x = 48",
+                "C": "x = 29",
+                "D": "x = 9"
+              },
+              "answer": "D",
+              "source_page": 70
+            },
+            {
+              "id": 89,
+              "question": "If log₁₀(1,000) = x, find the value of x.",
+              "options": {
+                "A": "1",
+                "B": "2",
+                "C": "3",
+                "D": "4"
+              },
+              "answer": "C",
+              "source_page": 70
+            },
+            {
+              "id": 90,
+              "question": "What is the gradient of the line passing through the points (2, 3) and (6, 11)?",
+              "options": {
+                "A": "2",
+                "B": "3",
+                "C": "4",
+                "D": "1"
+              },
+              "answer": "A",
+              "source_page": 70
+            },
+            {
+              "id": 91,
+              "question": "A contractor agreed to complete a project in 20 days using 15 workers. Only 10 workers started due to an emergency. After how many days must 5 more workers join for the project to still finish on time?",
+              "options": {
+                "A": "8",
+                "B": "10",
+                "C": "12",
+                "D": "6"
+              },
+              "answer": "A",
+              "source_page": 71
+            },
+            {
+              "id": 92,
+              "question": "A rectangular garden is 50 m long and 30 m wide. A path of uniform width built inside it reduces the green area by 396 m². What is the width of the path?",
+              "options": {
+                "A": "2 m",
+                "B": "3 m",
+                "C": "4 m",
+                "D": "5 m"
+              },
+              "answer": "B",
+              "source_page": 71
+            },
+            {
+              "id": 93,
+              "question": "A cylindrical tank of radius 7 m is filled with water to a height of 3 m. How much water is in the tank in litres? (Use π = 22/7; 1 m³ = 1,000 L)",
+              "options": {
+                "A": "462,000 L",
+                "B": "484,000 L",
+                "C": "402,000 L",
+                "D": "440,000 L"
+              },
+              "answer": "A",
+              "source_page": 71
+            },
+            {
+              "id": 94,
+              "question": "A trader sells a product at a 20% profit. If he had sold it for ₦60 more, his profit would have been 30%. What is the cost price of the product?",
+              "options": {
+                "A": "₦600",
+                "B": "₦500",
+                "C": "₦400",
+                "D": "₦300"
+              },
+              "answer": "A",
+              "source_page": 71
+            },
+            {
+              "id": 95,
+              "question": "A train traveling at 72 km/h crosses a stationary pole in 25 seconds. What is the length of the train in metres?",
+              "options": {
+                "A": "500 m",
+                "B": "450 m",
+                "C": "300 m",
+                "D": "200 m"
+              },
+              "answer": "A",
+              "source_page": 71
+            },
+            {
+              "id": 96,
+              "question": "A principal sum of money triples itself in 8 years at simple interest. How many years will it take the same principal to become five times itself at the same interest rate?",
+              "options": {
+                "A": "16",
+                "B": "20",
+                "C": "24",
+                "D": "32"
+              },
+              "answer": "A",
+              "source_page": 72
+            },
+            {
+              "id": 97,
+              "question": "A boat travels downstream in 2 hours and returns upstream in 3 hours. If the speed of the stream is 3 km/h, what is the speed of the boat in still water?",
+              "options": {
+                "A": "9 km/h",
+                "B": "10 km/h",
+                "C": "12 km/h",
+                "D": "15 km/h"
+              },
+              "answer": "D",
+              "source_page": 72
+            },
+            {
+              "id": 98,
+              "question": "If (x + 1)(x − 3) = x² − 2x − 3, what is the value of x² − 2x − 3 when x = 4?",
+              "options": {
+                "A": "5",
+                "B": "3",
+                "C": "8",
+                "D": "7"
+              },
+              "answer": "A",
+              "source_page": 72
+            },
+            {
+              "id": 99,
+              "question": "The average age of 5 students is 20 years. If a new student joins the group, the average age becomes 21. What is the age of the new student?",
+              "options": {
+                "A": "25",
+                "B": "26",
+                "C": "27",
+                "D": "30"
+              },
+              "answer": "B",
+              "source_page": 72
+            },
+            {
+              "id": 100,
+              "question": "The sum of the interior angles of a polygon is 1,440°. How many sides does the polygon have?",
+              "options": {
+                "A": "10",
+                "B": "9",
+                "C": "8",
+                "D": "12"
+              },
+              "answer": "A",
+              "source_page": 72
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
